@@ -12,6 +12,7 @@ TagManager:
   - Pullup
   - NO_CONTROL
   - ANI
+  - null
   layers:
   - Default
   - TransparentFX
