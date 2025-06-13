@@ -12,7 +12,7 @@ public class tuberiaBehabiour : MonoBehaviour
 
     private void Start()
     {
-        animator = GetComponent<Animator>();
+        animator = GetComponentInParent<Animator>();
       
     }
     // Update is called once per frame
@@ -28,17 +28,6 @@ public class tuberiaBehabiour : MonoBehaviour
               trigger.enabled = true;
         else trigger.enabled = false;
     }
-   
-
-    /* private void OnCollisionStay2D(Collision2D collision)
-     {
-         AnimatorStateInfo stateInfo = animator.GetCurrentAnimatorStateInfo(0);
-         if (stateInfo.IsName ("Arde") && collision.gameObject.tag == "Player") 
-         {
-             Destroy(collision.gameObject);
-         }
-     }*/
-
     private void OnTriggerEnter2D(Collider2D collision)
     {
         AnimatorStateInfo stateInfo = animator.GetCurrentAnimatorStateInfo(0);
