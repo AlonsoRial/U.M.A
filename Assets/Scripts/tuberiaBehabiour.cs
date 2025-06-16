@@ -5,15 +5,15 @@ using UnityEngine;
 
 public class tuberiaBehabiour : MonoBehaviour
 {
-     Animator animator;
-  
+    Animator animator;
+
     public BoxCollider2D trigger;
     public float timer = 5;
 
     private void Start()
     {
-        animator = GetComponentInParent<Animator>();
-      
+        animator = GetComponent<Animator>();
+
     }
     // Update is called once per frame
     void Update()
@@ -25,9 +25,20 @@ public class tuberiaBehabiour : MonoBehaviour
         }
         AnimatorStateInfo stateInfo = animator.GetCurrentAnimatorStateInfo(0);
         if (stateInfo.IsName("Arde"))
-              trigger.enabled = true;
+            trigger.enabled = true;
         else trigger.enabled = false;
     }
+
+
+    /* private void OnCollisionStay2D(Collision2D collision)
+     {
+         AnimatorStateInfo stateInfo = animator.GetCurrentAnimatorStateInfo(0);
+         if (stateInfo.IsName ("Arde") && collision.gameObject.tag == "Player") 
+         {
+             Destroy(collision.gameObject);
+         }
+     }*/
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
         AnimatorStateInfo stateInfo = animator.GetCurrentAnimatorStateInfo(0);
@@ -36,7 +47,7 @@ public class tuberiaBehabiour : MonoBehaviour
             gameObject.tag = "HAZARDS";
             timer = 1;
         }
-       
+
     }
 
 }
