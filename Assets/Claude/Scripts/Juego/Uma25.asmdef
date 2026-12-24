@@ -1,0 +1,1 @@
+{ "name": "Uma25", "rootNamespace": "Uma25", "references": ["Unity.InputSystem", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.RenderPipelines.Universal.2D.Runtime", "Unity.RenderPipelines.Universal.Runtime", "Unity.RenderPipelines.Core.Runtime"], "autoReferenced": false }

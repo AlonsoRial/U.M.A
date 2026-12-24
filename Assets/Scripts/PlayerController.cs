@@ -109,7 +109,7 @@ public class PlayerController : MonoBehaviour
         playerInput = GetComponent<PlayerInput>();
         animator = GetComponent<Animator>();
         vector2.x = 0;
-        rigidbody2.velocity = Vector3.zero;
+        rigidbody2.linearVelocity = Vector3.zero;
         InvokeRepeating(nameof(SonidosAlAndar), 0, _audio.TiempoRepeticionPasos);
     }
 
@@ -152,8 +152,8 @@ public class PlayerController : MonoBehaviour
 
         
 
-        controlAniX = rigidbody2.velocity.x !=0.0f && EstaEnTierra() ? 1:0;
-        controlAniY = rigidbody2.velocity.y != 0.0f && !EstaEnTierra() ? 1 : 0;
+        controlAniX = rigidbody2.linearVelocity.x !=0.0f && EstaEnTierra() ? 1:0;
+        controlAniY = rigidbody2.linearVelocity.y != 0.0f && !EstaEnTierra() ? 1 : 0;
 
         animator.SetInteger("V_X",controlAniX);
        // animator.SetInteger("V_Y", controlAniY);
@@ -179,7 +179,7 @@ public class PlayerController : MonoBehaviour
     {
         
 
-        if (EstaEnTierra() && rigidbody2.velocity.x !=0) 
+        if (EstaEnTierra() && rigidbody2.linearVelocity.x !=0) 
         {
             _audio.AudioPasos.PlayOneShot(_audio.AudioPasos.clip);
         }
@@ -206,13 +206,13 @@ public class PlayerController : MonoBehaviour
             //Velocidad normal del jugador mientras no est� saltando en la parez
             if (!saltandoParez)
             {
-                rigidbody2.velocity = new Vector2(vector2.x * velocidadX, rigidbody2.velocity.y);
+                rigidbody2.linearVelocity = new Vector2(vector2.x * velocidadX, rigidbody2.linearVelocity.y);
             }
 
 
-            if (rigidbody2.velocity.y < 0)
+            if (rigidbody2.linearVelocity.y < 0)
             {
-                rigidbody2.velocity = new Vector2(velocidadXCaida * vector2.x, rigidbody2.velocity.y); //la velocidad horizontal cuando el jugador caiga
+                rigidbody2.linearVelocity = new Vector2(velocidadXCaida * vector2.x, rigidbody2.linearVelocity.y); //la velocidad horizontal cuando el jugador caiga
                 rigidbody2.gravityScale += Time.deltaTime * gravedadCaida; //se le suma la gravedad
             }
 
@@ -221,7 +221,7 @@ public class PlayerController : MonoBehaviour
             if (estaenDash)
             {
                 //rigidbody2.AddForce(new Vector2(direcionDash* velocidadDash,0));
-                rigidbody2.velocity = new Vector2(direcionDash * velocidadDash, 0);
+                rigidbody2.linearVelocity = new Vector2(direcionDash * velocidadDash, 0);
             }
 
 
@@ -229,14 +229,14 @@ public class PlayerController : MonoBehaviour
             if (enMuro)
             {
 
-                rigidbody2.velocity = new Vector2(rigidbody2.velocity.x, Mathf.Clamp(rigidbody2.velocity.y, -0, float.MaxValue));
+                rigidbody2.linearVelocity = new Vector2(rigidbody2.linearVelocity.x, Mathf.Clamp(rigidbody2.linearVelocity.y, -0, float.MaxValue));
             }
 
             //si la velocidad de caida sobrepasa a la maxima, la maxima velocidad de caida ser� la velocidad de caida
-            if (rigidbody2.velocity.y < MAX_Velocidad_Caida)
+            if (rigidbody2.linearVelocity.y < MAX_Velocidad_Caida)
             {
 
-                rigidbody2.velocity = new Vector2(rigidbody2.velocity.x, MAX_Velocidad_Caida);
+                rigidbody2.linearVelocity = new Vector2(rigidbody2.linearVelocity.x, MAX_Velocidad_Caida);
             }
 
   
@@ -302,7 +302,7 @@ public class PlayerController : MonoBehaviour
     {
         //source.PlayOneShot(sonidoSalto);
         _audio.AudioSalto.PlayOneShot(_audio.AudioSalto.clip);
-        rigidbody2.velocity = new Vector2(rigidbody2.velocity.x, fuerzaSalto);
+        rigidbody2.linearVelocity = new Vector2(rigidbody2.linearVelocity.x, fuerzaSalto);
     }
 
     //Salto
@@ -336,7 +336,7 @@ public class PlayerController : MonoBehaviour
         if (callbackContext.started && EstaEnMuro() && enMuro)
         {
             //la velocidad pasa a ser a la de la fuerza del salto, se le invierte el input de horizontal para el giro del jugador
-            rigidbody2.velocity = new Vector2(fuerzaSaltoPared.x * -vector2.x, fuerzaSaltoPared.y);
+            rigidbody2.linearVelocity = new Vector2(fuerzaSaltoPared.x * -vector2.x, fuerzaSaltoPared.y);
             StartCoroutine(TiempoSaltoParez()); //llamada al hilo
             rigidbody2.gravityScale = gravedad;
         }

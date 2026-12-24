@@ -38,7 +38,7 @@ public class BichoBehaviour : MonoBehaviour
     {
         if (collision.tag == "Player")
         {
-            rb.velocity = new Vector2(velocidad * posicion, 0);
+            rb.linearVelocity = new Vector2(velocidad * posicion, 0);
             animator.SetTrigger("Visto");
             StartCoroutine(DuracionVida());
 

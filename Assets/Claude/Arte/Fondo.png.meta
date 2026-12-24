@@ -1,0 +1,6582 @@
+fileFormatVersion: 2
+guid: 181d2383560ca464499468ddd7605acd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5130558894233647175
+    second: Fondo_0
+  - first:
+      213: -6591398241315501481
+    second: Fondo_1
+  - first:
+      213: -4319421962377608685
+    second: Fondo_2
+  - first:
+      213: -2204139856334793431
+    second: Fondo_3
+  - first:
+      213: 9007753492523212802
+    second: Fondo_4
+  - first:
+      213: 6833406266073660057
+    second: Fondo_5
+  - first:
+      213: 647979499384485861
+    second: Fondo_6
+  - first:
+      213: 4542592634354455548
+    second: Fondo_7
+  - first:
+      213: 7866831467663701733
+    second: Fondo_8
+  - first:
+      213: 6512632548924161516
+    second: Fondo_9
+  - first:
+      213: 2286005450664133412
+    second: Fondo_10
+  - first:
+      213: -1981411725868670943
+    second: Fondo_11
+  - first:
+      213: -6017330433812420593
+    second: Fondo_12
+  - first:
+      213: 8886927227826886054
+    second: Fondo_13
+  - first:
+      213: -1236111866775402417
+    second: Fondo_14
+  - first:
+      213: 4166281135991799361
+    second: Fondo_15
+  - first:
+      213: -6498053794725963227
+    second: Fondo_16
+  - first:
+      213: -6202797796285219890
+    second: Fondo_17
+  - first:
+      213: 3432075100797436027
+    second: Fondo_18
+  - first:
+      213: 7287646246562490923
+    second: Fondo_19
+  - first:
+      213: 8737691132038563278
+    second: Fondo_20
+  - first:
+      213: -8194927375704922205
+    second: Fondo_21
+  - first:
+      213: 7473992710853811257
+    second: Fondo_22
+  - first:
+      213: 7882221837341487959
+    second: Fondo_23
+  - first:
+      213: -6181842670588472274
+    second: Fondo_24
+  - first:
+      213: -5390361674206532510
+    second: Fondo_25
+  - first:
+      213: 7981947825199495172
+    second: Fondo_26
+  - first:
+      213: -7130453013512567604
+    second: Fondo_27
+  - first:
+      213: -3297671448517494935
+    second: Fondo_28
+  - first:
+      213: 4227516039415562115
+    second: Fondo_29
+  - first:
+      213: 3317107091630953341
+    second: Fondo_30
+  - first:
+      213: -2551074347645419894
+    second: Fondo_31
+  - first:
+      213: 7670778876128419448
+    second: Fondo_32
+  - first:
+      213: -2556587180306185184
+    second: Fondo_33
+  - first:
+      213: -5196613312956635018
+    second: Fondo_34
+  - first:
+      213: 1353533611078567461
+    second: Fondo_35
+  - first:
+      213: -3784848860163783291
+    second: Fondo_36
+  - first:
+      213: 7609214681549022015
+    second: Fondo_37
+  - first:
+      213: -1875498217059149576
+    second: Fondo_38
+  - first:
+      213: -1522517790112924330
+    second: Fondo_39
+  - first:
+      213: 7177097269423817213
+    second: Fondo_40
+  - first:
+      213: -9121735266053942383
+    second: Fondo_41
+  - first:
+      213: -1131264764469185132
+    second: Fondo_42
+  - first:
+      213: -4651765946786853063
+    second: Fondo_43
+  - first:
+      213: -5906909716761868819
+    second: Fondo_44
+  - first:
+      213: -9087154402370527774
+    second: Fondo_45
+  - first:
+      213: 3825884057380449368
+    second: Fondo_46
+  - first:
+      213: 4051441719198743304
+    second: Fondo_47
+  - first:
+      213: 7391456066360184692
+    second: Fondo_48
+  - first:
+      213: -5849171490748991692
+    second: Fondo_49
+  - first:
+      213: 7876882197059575494
+    second: Fondo_50
+  - first:
+      213: -2545329870755364312
+    second: Fondo_51
+  - first:
+      213: 6577136002729282912
+    second: Fondo_52
+  - first:
+      213: 800242295179616864
+    second: Fondo_53
+  - first:
+      213: -8953231464321431188
+    second: Fondo_54
+  - first:
+      213: -6610983352303606467
+    second: Fondo_55
+  - first:
+      213: -284300647850129477
+    second: Fondo_56
+  - first:
+      213: 1022742426774995114
+    second: Fondo_57
+  - first:
+      213: -1443482100304859933
+    second: Fondo_58
+  - first:
+      213: -3098328637844285840
+    second: Fondo_59
+  - first:
+      213: 7299987945910498962
+    second: Fondo_60
+  - first:
+      213: 4043332475913511180
+    second: Fondo_61
+  - first:
+      213: 4259483801533484995
+    second: Fondo_62
+  - first:
+      213: -4199766163723221434
+    second: Fondo_63
+  - first:
+      213: -964101738834390544
+    second: Fondo_64
+  - first:
+      213: -7131940249002353225
+    second: Fondo_65
+  - first:
+      213: -3105358319110824644
+    second: Fondo_66
+  - first:
+      213: -8882815985811820989
+    second: Fondo_67
+  - first:
+      213: -7770174003881528065
+    second: Fondo_68
+  - first:
+      213: -8546110803900153828
+    second: Fondo_69
+  - first:
+      213: 7680737177265037493
+    second: Fondo_70
+  - first:
+      213: -6816143375922078652
+    second: Fondo_71
+  - first:
+      213: -5755762904793130347
+    second: Fondo_72
+  - first:
+      213: 513516682113126650
+    second: Fondo_73
+  - first:
+      213: -7409312270286826011
+    second: Fondo_74
+  - first:
+      213: 7209126197176578365
+    second: Fondo_75
+  - first:
+      213: -2774978835848175794
+    second: Fondo_76
+  - first:
+      213: 7644624147950392556
+    second: Fondo_77
+  - first:
+      213: -8594625294021288108
+    second: Fondo_78
+  - first:
+      213: 8678788980365885584
+    second: Fondo_79
+  - first:
+      213: 2899670459477374225
+    second: Fondo_80
+  - first:
+      213: -4751444911482227492
+    second: Fondo_81
+  - first:
+      213: 3022774633557197194
+    second: Fondo_82
+  - first:
+      213: -5849532473091664000
+    second: Fondo_83
+  - first:
+      213: 8330584346597215960
+    second: Fondo_84
+  - first:
+      213: 1267371529568116172
+    second: Fondo_85
+  - first:
+      213: 4446947182823729744
+    second: Fondo_86
+  - first:
+      213: 4811229103405928476
+    second: Fondo_87
+  - first:
+      213: 4951033807681039268
+    second: Fondo_88
+  - first:
+      213: 3773187822448211011
+    second: Fondo_89
+  - first:
+      213: 1170211395218184623
+    second: Fondo_90
+  - first:
+      213: -2600801582685465557
+    second: Fondo_91
+  - first:
+      213: 346028685299398804
+    second: Fondo_92
+  - first:
+      213: 6170588952412659085
+    second: Fondo_93
+  - first:
+      213: -1331596138257327675
+    second: Fondo_94
+  - first:
+      213: 8161758369799541481
+    second: Fondo_95
+  - first:
+      213: -8487298049995716872
+    second: Fondo_96
+  - first:
+      213: -165749728146514369
+    second: Fondo_97
+  - first:
+      213: 5102581956285505946
+    second: Fondo_98
+  - first:
+      213: -6815503894579056195
+    second: Fondo_99
+  - first:
+      213: 590961700163302836
+    second: Fondo_100
+  - first:
+      213: -1148682526088905599
+    second: Fondo_101
+  - first:
+      213: 3018464642822485150
+    second: Fondo_102
+  - first:
+      213: 3308678891282231455
+    second: Fondo_103
+  - first:
+      213: 5672977683556948336
+    second: Fondo_104
+  - first:
+      213: -8140976655171315952
+    second: Fondo_105
+  - first:
+      213: -6080488108882376147
+    second: Fondo_106
+  - first:
+      213: 6778909016178019346
+    second: Fondo_107
+  - first:
+      213: 6605657431899731873
+    second: Fondo_108
+  - first:
+      213: 1362411089475070712
+    second: Fondo_109
+  - first:
+      213: 8910584655651125973
+    second: Fondo_110
+  - first:
+      213: 3563906900784790023
+    second: Fondo_111
+  - first:
+      213: 452032330984667347
+    second: Fondo_112
+  - first:
+      213: 1098397463008658346
+    second: Fondo_113
+  - first:
+      213: 4788292322801969677
+    second: Fondo_114
+  - first:
+      213: -4289121629305352702
+    second: Fondo_115
+  - first:
+      213: 4610637240215349375
+    second: Fondo_116
+  - first:
+      213: -3655213480595900781
+    second: Fondo_117
+  - first:
+      213: 668955465124199484
+    second: Fondo_118
+  - first:
+      213: 1661060291075561035
+    second: Fondo_119
+  - first:
+      213: -5096989309792095917
+    second: Fondo_120
+  - first:
+      213: -3946395428828988085
+    second: Fondo_121
+  - first:
+      213: -7120765428267711957
+    second: Fondo_122
+  - first:
+      213: -3742015800062167487
+    second: Fondo_123
+  - first:
+      213: 4642941691660666854
+    second: Fondo_124
+  - first:
+      213: -8019403176722465644
+    second: Fondo_125
+  - first:
+      213: 6789453075595152989
+    second: Fondo_126
+  - first:
+      213: -1285391933420663127
+    second: Fondo_127
+  - first:
+      213: -8837256674544658768
+    second: Fondo_128
+  - first:
+      213: -7462692528492953939
+    second: Fondo_129
+  - first:
+      213: 3276482249282047724
+    second: Fondo_130
+  - first:
+      213: -3234538575331313268
+    second: Fondo_131
+  - first:
+      213: 3332543712634219745
+    second: Fondo_132
+  - first:
+      213: 125231219724066396
+    second: Fondo_133
+  - first:
+      213: -1103134643805127677
+    second: Fondo_134
+  - first:
+      213: -606644106478658322
+    second: Fondo_135
+  - first:
+      213: 4444481232854693339
+    second: Fondo_136
+  - first:
+      213: 5852371594393089541
+    second: Fondo_137
+  - first:
+      213: -3543326169520215944
+    second: Fondo_138
+  - first:
+      213: -734976263856590567
+    second: Fondo_139
+  - first:
+      213: 1397823946269434946
+    second: Fondo_140
+  - first:
+      213: 6127683330030500482
+    second: Fondo_141
+  - first:
+      213: 2122550539664533207
+    second: Fondo_142
+  - first:
+      213: -476764936634045011
+    second: Fondo_143
+  - first:
+      213: 5661779555304030443
+    second: Fondo_144
+  - first:
+      213: -8411969589339111371
+    second: Fondo_145
+  - first:
+      213: 4710570728815625745
+    second: Fondo_146
+  - first:
+      213: 5274831089921485997
+    second: Fondo_147
+  - first:
+      213: -1906921550262339733
+    second: Fondo_148
+  - first:
+      213: -6564354942401762965
+    second: Fondo_149
+  - first:
+      213: -6060461679460822868
+    second: Fondo_150
+  - first:
+      213: -2990868695280043902
+    second: Fondo_151
+  - first:
+      213: 1182458693900401836
+    second: Fondo_152
+  - first:
+      213: -2144183888783146067
+    second: Fondo_153
+  - first:
+      213: 6543157478395409641
+    second: Fondo_154
+  - first:
+      213: 6639235287135622720
+    second: Fondo_155
+  - first:
+      213: 7439948935630392335
+    second: Fondo_156
+  - first:
+      213: 6799479240268828234
+    second: Fondo_157
+  - first:
+      213: -325687452881235701
+    second: Fondo_158
+  - first:
+      213: 6812256699682999981
+    second: Fondo_159
+  - first:
+      213: -1801942354735287205
+    second: Fondo_160
+  - first:
+      213: -6222373116325526230
+    second: Fondo_161
+  - first:
+      213: 1549535242529851755
+    second: Fondo_162
+  - first:
+      213: 32528913375173307
+    second: Fondo_163
+  - first:
+      213: 508112979312005602
+    second: Fondo_164
+  - first:
+      213: 4437598164699836136
+    second: Fondo_165
+  - first:
+      213: -3269200098821717378
+    second: Fondo_166
+  - first:
+      213: 6585772629430094356
+    second: Fondo_167
+  - first:
+      213: -6788022292534430754
+    second: Fondo_168
+  - first:
+      213: -3152460931704723052
+    second: Fondo_169
+  - first:
+      213: 5308953616989765477
+    second: Fondo_170
+  - first:
+      213: -5452143528987158735
+    second: Fondo_171
+  - first:
+      213: 5248913904484239861
+    second: Fondo_172
+  - first:
+      213: -4893374677617133155
+    second: Fondo_173
+  - first:
+      213: -7549766233103727390
+    second: Fondo_174
+  - first:
+      213: -8022128714701985610
+    second: Fondo_175
+  - first:
+      213: -4201168114765448730
+    second: Fondo_176
+  - first:
+      213: 144826214790298768
+    second: Fondo_177
+  - first:
+      213: 5138058520171211912
+    second: Fondo_178
+  - first:
+      213: 9028602998458412554
+    second: Fondo_179
+  - first:
+      213: -5832292793896530473
+    second: Fondo_180
+  - first:
+      213: 3508938067208315626
+    second: Fondo_181
+  - first:
+      213: 6573582336458945567
+    second: Fondo_182
+  - first:
+      213: -1563315097387757856
+    second: Fondo_183
+  - first:
+      213: -8991137199911673813
+    second: Fondo_184
+  - first:
+      213: -692992699576850968
+    second: Fondo_185
+  - first:
+      213: 169753743712149419
+    second: Fondo_186
+  - first:
+      213: -3686548973645409989
+    second: Fondo_187
+  - first:
+      213: 1319814045218829019
+    second: Fondo_188
+  - first:
+      213: 7728833668187419615
+    second: Fondo_189
+  - first:
+      213: 3200399205178690943
+    second: Fondo_190
+  - first:
+      213: 3039388742558999436
+    second: Fondo_191
+  - first:
+      213: 8290353968658281847
+    second: Fondo_192
+  - first:
+      213: -6042689256716523921
+    second: Fondo_193
+  - first:
+      213: -9059357687418681169
+    second: Fondo_194
+  - first:
+      213: -2365770841059813525
+    second: Fondo_195
+  - first:
+      213: -4293202523798193352
+    second: Fondo_196
+  - first:
+      213: -4606031080619624016
+    second: Fondo_197
+  - first:
+      213: 3760390588676007186
+    second: Fondo_198
+  - first:
+      213: -6590411567868133172
+    second: Fondo_199
+  - first:
+      213: 4010826794269730148
+    second: Fondo_200
+  - first:
+      213: 9164962731751332209
+    second: Fondo_201
+  - first:
+      213: -9203132270796186933
+    second: Fondo_202
+  - first:
+      213: -3014640096608923096
+    second: Fondo_203
+  - first:
+      213: -3136379680188030676
+    second: Fondo_204
+  - first:
+      213: 5197426004599477135
+    second: Fondo_205
+  - first:
+      213: 3279916254658646440
+    second: Fondo_206
+  - first:
+      213: 835640824744436285
+    second: Fondo_207
+  - first:
+      213: -4492217814472130742
+    second: Fondo_208
+  - first:
+      213: -8350777290884126130
+    second: Fondo_209
+  - first:
+      213: -2080130562867323618
+    second: Fondo_210
+  - first:
+      213: -7481139012092817481
+    second: Fondo_211
+  - first:
+      213: 7386560014281543719
+    second: Fondo_212
+  - first:
+      213: -8936939723884730224
+    second: Fondo_213
+  - first:
+      213: 3623555973768060396
+    second: Fondo_214
+  - first:
+      213: -8089464495212048127
+    second: Fondo_215
+  - first:
+      213: -3912680226329668222
+    second: Fondo_216
+  - first:
+      213: 8934395924207494451
+    second: Fondo_217
+  - first:
+      213: 7430988947895765024
+    second: Fondo_218
+  - first:
+      213: 4757678377218481820
+    second: Fondo_219
+  - first:
+      213: -7718805978378304766
+    second: Fondo_220
+  - first:
+      213: -123285776185424043
+    second: Fondo_221
+  - first:
+      213: -8603609231907469814
+    second: Fondo_222
+  - first:
+      213: 6970562609377319328
+    second: Fondo_223
+  - first:
+      213: -3212045167185912487
+    second: Fondo_224
+  - first:
+      213: 8877878428273013095
+    second: Fondo_225
+  - first:
+      213: -4436162797365542981
+    second: Fondo_226
+  - first:
+      213: 5946218036908113830
+    second: Fondo_227
+  - first:
+      213: 3241993363357747902
+    second: Fondo_228
+  - first:
+      213: 2929661607281999166
+    second: Fondo_229
+  - first:
+      213: 6568405870156190918
+    second: Fondo_230
+  - first:
+      213: 1946853326052611409
+    second: Fondo_231
+  - first:
+      213: 4274912678428379655
+    second: Fondo_232
+  - first:
+      213: 5264296188019020382
+    second: Fondo_233
+  - first:
+      213: 3187662692557688588
+    second: Fondo_234
+  - first:
+      213: 2264149139879599254
+    second: Fondo_235
+  - first:
+      213: -7851746854760275282
+    second: Fondo_236
+  - first:
+      213: -3741806668946201586
+    second: Fondo_237
+  - first:
+      213: 1106360208577079292
+    second: Fondo_238
+  - first:
+      213: -4108998120704254873
+    second: Fondo_239
+  - first:
+      213: 4138220138274135412
+    second: Fondo_240
+  - first:
+      213: -6332626604758637765
+    second: Fondo_241
+  - first:
+      213: 292325680050183325
+    second: Fondo_242
+  - first:
+      213: -4924709490008533211
+    second: Fondo_243
+  - first:
+      213: 5901756139532044729
+    second: Fondo_244
+  - first:
+      213: -4344390677986415718
+    second: Fondo_245
+  - first:
+      213: -4224177279577148980
+    second: Fondo_246
+  - first:
+      213: -5927643461905637177
+    second: Fondo_247
+  - first:
+      213: -2315927720459164257
+    second: Fondo_248
+  - first:
+      213: -7641788089573544913
+    second: Fondo_249
+  - first:
+      213: 6561290745432388850
+    second: Fondo_250
+  - first:
+      213: 7147791738215115806
+    second: Fondo_251
+  - first:
+      213: 5843969245306293402
+    second: Fondo_252
+  - first:
+      213: 5786089021755578127
+    second: Fondo_253
+  - first:
+      213: 6316010733312527758
+    second: Fondo_254
+  - first:
+      213: 7578918142982796097
+    second: Fondo_255
+  - first:
+      213: 7989365860144807449
+    second: Fondo_256
+  - first:
+      213: -450620727205785545
+    second: Fondo_257
+  - first:
+      213: 25095407794282831
+    second: Fondo_258
+  - first:
+      213: -1321047279924132745
+    second: Fondo_259
+  - first:
+      213: 7292952497137607091
+    second: Fondo_260
+  - first:
+      213: 3445661367285361921
+    second: Fondo_261
+  - first:
+      213: 2341178926848857823
+    second: Fondo_262
+  - first:
+      213: -855185041931728518
+    second: Fondo_263
+  - first:
+      213: 8407156799848669103
+    second: Fondo_264
+  - first:
+      213: -5331102443938146080
+    second: Fondo_265
+  - first:
+      213: 8025583442411993090
+    second: Fondo_266
+  - first:
+      213: -7831825474373099642
+    second: Fondo_267
+  - first:
+      213: 7378023988065746609
+    second: Fondo_268
+  - first:
+      213: -8362846154395374376
+    second: Fondo_269
+  - first:
+      213: 5538112051157543274
+    second: Fondo_270
+  - first:
+      213: -859602877170198737
+    second: Fondo_271
+  - first:
+      213: 8234926634183290376
+    second: Fondo_272
+  - first:
+      213: 6011750311689863385
+    second: Fondo_273
+  - first:
+      213: -6887921631821627091
+    second: Fondo_274
+  - first:
+      213: -1796368303127744843
+    second: Fondo_275
+  - first:
+      213: -5468506897493402890
+    second: Fondo_276
+  - first:
+      213: -8752245014518200806
+    second: Fondo_277
+  - first:
+      213: 2186587373875451366
+    second: Fondo_278
+  - first:
+      213: -6796163174672662511
+    second: Fondo_279
+  - first:
+      213: -1352141731709898566
+    second: Fondo_280
+  - first:
+      213: -5443796205873821359
+    second: Fondo_281
+  - first:
+      213: -1088702426870882365
+    second: Fondo_282
+  - first:
+      213: -2012200697275020647
+    second: Fondo_283
+  - first:
+      213: 756816551992762581
+    second: Fondo_284
+  - first:
+      213: 281306569090533599
+    second: Fondo_285
+  - first:
+      213: -7437437108808878987
+    second: Fondo_286
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: 25
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: maquina_abajo_1_0
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 1261
+        width: 184
+        height: 125
+      alignment: 9
+      pivot: {x: 0.4701087, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b47c2393295112ff4a26f0a72d38ebb2
+      internalID: 1248324907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_1_1
+      rect:
+        serializedVersion: 2
+        x: 3405
+        y: 1398
+        width: 182
+        height: 126
+      alignment: 9
+      pivot: {x: 0.4752747, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4a955344129e31c6d1ae5ba2dc683ef
+      internalID: -1811478383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_1_2
+      rect:
+        serializedVersion: 2
+        x: 2841
+        y: 1397
+        width: 184
+        height: 127
+      alignment: 9
+      pivot: {x: 0.4701087, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7021018a7065ec629fd33907c5285463
+      internalID: 1859048973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_1_3
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 1261
+        width: 184
+        height: 125
+      alignment: 9
+      pivot: {x: 0.4701087, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24d542354f1cd45eb08f6d71d7de73e2
+      internalID: -382277436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_1_4
+      rect:
+        serializedVersion: 2
+        x: 3591
+        y: 1398
+        width: 182
+        height: 126
+      alignment: 9
+      pivot: {x: 0.4752747, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 694b9695478c33e41947d04edccb6a5e
+      internalID: 567634074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_1_5
+      rect:
+        serializedVersion: 2
+        x: 3029
+        y: 1397
+        width: 184
+        height: 127
+      alignment: 9
+      pivot: {x: 0.4701087, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd210f410eaf53d79c8acd488ac52958
+      internalID: 86844601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_1_6
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 1261
+        width: 184
+        height: 125
+      alignment: 9
+      pivot: {x: 0.4701087, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a8c44afb982062d7dc7b3825cff21f9
+      internalID: -1828761372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_1_7
+      rect:
+        serializedVersion: 2
+        x: 3777
+        y: 1398
+        width: 182
+        height: 126
+      alignment: 9
+      pivot: {x: 0.4752747, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3753ebdcf9e54e1c9ac74bd6a9f3ad54
+      internalID: 2078793879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_1_8
+      rect:
+        serializedVersion: 2
+        x: 3217
+        y: 1397
+        width: 184
+        height: 127
+      alignment: 9
+      pivot: {x: 0.4701087, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02aa438da0d137beaafa4baa3c752b91
+      internalID: 1674830251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_1_9
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 1261
+        width: 184
+        height: 125
+      alignment: 9
+      pivot: {x: 0.4701087, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5aa327f1e13137c62a89156e9d76cde
+      internalID: -1464643933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_1_10
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1260
+        width: 182
+        height: 126
+      alignment: 9
+      pivot: {x: 0.4752747, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc1eae002c45b8f819cd0f8721348647
+      internalID: -1060495042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_1_11
+      rect:
+        serializedVersion: 2
+        x: 3217
+        y: 1397
+        width: 184
+        height: 127
+      alignment: 9
+      pivot: {x: 0.4701087, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33b63f5aae632271f6f834583105f227
+      internalID: -1373432147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_2_0
+      rect:
+        serializedVersion: 2
+        x: 2797
+        y: 1890
+        width: 284
+        height: 156
+      alignment: 9
+      pivot: {x: 0.4753521, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 379638fa1fc3bc83dbf40a03f9f45132
+      internalID: -899775064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_2_1
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 1528
+        width: 283
+        height: 154
+      alignment: 9
+      pivot: {x: 0.4770318, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15d61b7d0b2549f16538ed5f8f9b0abe
+      internalID: -1914748565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_2_2
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1528
+        width: 284
+        height: 154
+      alignment: 9
+      pivot: {x: 0.4753521, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fee1749262314cb4da45c792703419d8
+      internalID: -1679425029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_2_3
+      rect:
+        serializedVersion: 2
+        x: 3085
+        y: 1890
+        width: 284
+        height: 156
+      alignment: 9
+      pivot: {x: 0.4753521, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b368481d28a1bde1a6f7dfaae3b6e423
+      internalID: -26229719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_2_4
+      rect:
+        serializedVersion: 2
+        x: 2510
+        y: 1889
+        width: 283
+        height: 157
+      alignment: 9
+      pivot: {x: 0.4770318, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bf3433372271f34c7431984590efec6
+      internalID: -896860330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_2_5
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 1889
+        width: 284
+        height: 157
+      alignment: 9
+      pivot: {x: 0.4753521, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7988be0b30037caec9acc7f416dbedbd
+      internalID: 1785074405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_2_6
+      rect:
+        serializedVersion: 2
+        x: 2222
+        y: 1889
+        width: 284
+        height: 157
+      alignment: 9
+      pivot: {x: 0.4753521, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: badf9e0506d428180c03c1099eacea5f
+      internalID: 1464908302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_2_7
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 1530
+        width: 283
+        height: 152
+      alignment: 9
+      pivot: {x: 0.4770318, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb27388989fd879255b51f5ef031dfc2
+      internalID: -895560558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_2_8
+      rect:
+        serializedVersion: 2
+        x: 3660
+        y: 1891
+        width: 284
+        height: 155
+      alignment: 9
+      pivot: {x: 0.4753521, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44e4f86b6a078dcb8bdd1a8f8c078b1c
+      internalID: -1428718558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_2_9
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1530
+        width: 284
+        height: 152
+      alignment: 9
+      pivot: {x: 0.4753521, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87ce57e0059cf8b98e358c6e7abda078
+      internalID: 491764711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_2_10
+      rect:
+        serializedVersion: 2
+        x: 3373
+        y: 1890
+        width: 283
+        height: 156
+      alignment: 9
+      pivot: {x: 0.4770318, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9eaef4b26c64f551707715b71be8442
+      internalID: 1345500747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_2_11
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1530
+        width: 284
+        height: 152
+      alignment: 9
+      pivot: {x: 0.4753521, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cb2d4f7ae21c01c48249c57f08dbdeb
+      internalID: -1482189215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_3_0
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 826
+        width: 130
+        height: 45
+      alignment: 9
+      pivot: {x: 0.56153846, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abe50f32519cd93752dc105da893e1a6
+      internalID: -471187060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_3_1
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 826
+        width: 131
+        height: 45
+      alignment: 9
+      pivot: {x: 0.5648855, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3e1e33c9ebd65b9e59a1770ad20741c
+      internalID: -966840617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_3_2
+      rect:
+        serializedVersion: 2
+        x: 2566
+        y: 892
+        width: 130
+        height: 54
+      alignment: 9
+      pivot: {x: 0.56153846, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3162d33697e0ce57aec244013e4385d2
+      internalID: 45839439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_3_3
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 821
+        width: 130
+        height: 50
+      alignment: 9
+      pivot: {x: 0.56153846, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e20c327a5b43dfd338eac22f05433f64
+      internalID: 1013081572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_3_4
+      rect:
+        serializedVersion: 2
+        x: 3638
+        y: 894
+        width: 131
+        height: 52
+      alignment: 9
+      pivot: {x: 0.5648855, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7a0b2a6457631e2288e800ffa644143
+      internalID: 2044268554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_3_5
+      rect:
+        serializedVersion: 2
+        x: 3908
+        y: 894
+        width: 130
+        height: 52
+      alignment: 9
+      pivot: {x: 0.56153846, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2199d698e8f7ed45e7450827eeb4a207
+      internalID: -1728701044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_3_6
+      rect:
+        serializedVersion: 2
+        x: 3102
+        y: 893
+        width: 130
+        height: 53
+      alignment: 9
+      pivot: {x: 0.56153846, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 997b7137745f558bdca0f8ea9dcfbdd1
+      internalID: -68253774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_3_7
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 820
+        width: 131
+        height: 51
+      alignment: 9
+      pivot: {x: 0.5648855, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66c411351f340cadcbcb1b9e1e2a2810
+      internalID: 384984258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_3_8
+      rect:
+        serializedVersion: 2
+        x: 3236
+        y: 893
+        width: 130
+        height: 53
+      alignment: 9
+      pivot: {x: 0.56153846, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ed11192861ac081903034c0a2885b65
+      internalID: -2131912154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_3_9
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 892
+        width: 130
+        height: 54
+      alignment: 9
+      pivot: {x: 0.56153846, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f46f6f929dca66a0929e6b0534a4e2b
+      internalID: 1173173117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_3_10
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 826
+        width: 131
+        height: 45
+      alignment: 9
+      pivot: {x: 0.5648855, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3457d32384fa12ed66cbdd9bd1092751
+      internalID: -491428388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_3_11
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 826
+        width: 130
+        height: 45
+      alignment: 9
+      pivot: {x: 0.56153846, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6da02ccbec42b18ec73212bf4b955d9c
+      internalID: -1635755768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_4_0
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 1037
+        width: 130
+        height: 93
+      alignment: 9
+      pivot: {x: 0.44615385, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0f0feaa8cdc7cd51e3eaa1d17f055ff
+      internalID: 1756201027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_4_1
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 1037
+        width: 130
+        height: 93
+      alignment: 9
+      pivot: {x: 0.44615385, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f78da42b37a71458c941e60772319c05
+      internalID: -230950837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_4_2
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1037
+        width: 131
+        height: 93
+      alignment: 9
+      pivot: {x: 0.4427481, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a2e38c4c36e6d4f0e45e1c4bd6531df
+      internalID: 840410009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_4_3
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 1037
+        width: 130
+        height: 93
+      alignment: 9
+      pivot: {x: 0.44615385, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c979ea9c6324cd1bdbcb1b292eb870c7
+      internalID: 2090854529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_4_4
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 1037
+        width: 130
+        height: 93
+      alignment: 9
+      pivot: {x: 0.44615385, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19dd2a38769112438742200edd0de415
+      internalID: -1808592033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_4_5
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 1037
+        width: 130
+        height: 93
+      alignment: 9
+      pivot: {x: 0.44615385, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95ee768e69e259e84db6e760a501501d
+      internalID: 20451357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_4_6
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 1037
+        width: 130
+        height: 93
+      alignment: 9
+      pivot: {x: 0.44615385, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7cd4cbf6d88fc0f3ce7353dcada0948
+      internalID: 67664172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_4_7
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 1037
+        width: 130
+        height: 93
+      alignment: 9
+      pivot: {x: 0.44615385, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a44aa679cebe699d6998215f7b67a87
+      internalID: -1974457890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_4_8
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 1037
+        width: 130
+        height: 93
+      alignment: 9
+      pivot: {x: 0.44615385, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 276fee8ee5494576c84749c25d76b919
+      internalID: -1455672131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_4_9
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 1037
+        width: 131
+        height: 93
+      alignment: 9
+      pivot: {x: 0.4427481, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05ff94d8e261be158524daf2e1093a59
+      internalID: 495111800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_4_10
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 1037
+        width: 130
+        height: 93
+      alignment: 9
+      pivot: {x: 0.44615385, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ef1f8338d48675cdc4e0fcc2385bd83
+      internalID: 1132734155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_4_11
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 1037
+        width: 130
+        height: 93
+      alignment: 9
+      pivot: {x: 0.44615385, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb0b5ac53789e13f1f6cd38597f5ae45
+      internalID: -1488803101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_5_0
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 950
+        width: 127
+        height: 82
+      alignment: 9
+      pivot: {x: 0.48425198, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04e2f024a32b14b9eb8d71fcc1c08d1c
+      internalID: 2012401920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_5_1
+      rect:
+        serializedVersion: 2
+        x: 3638
+        y: 1047
+        width: 127
+        height: 83
+      alignment: 9
+      pivot: {x: 0.48425198, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa369f05a6d8002148e8474f30055f02
+      internalID: 44601791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_5_2
+      rect:
+        serializedVersion: 2
+        x: 2005
+        y: 1041
+        width: 127
+        height: 89
+      alignment: 9
+      pivot: {x: 0.48425198, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8aece5671f9cf12b400d9a3aa3534d83
+      internalID: -1572821353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_5_3
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 1037
+        width: 127
+        height: 93
+      alignment: 9
+      pivot: {x: 0.48425198, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cf97affe435342c1615fa72d54bd8b9
+      internalID: -1687599973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_5_4
+      rect:
+        serializedVersion: 2
+        x: 3342
+        y: 1162
+        width: 127
+        height: 94
+      alignment: 9
+      pivot: {x: 0.48425198, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7df19b8f0cc56e4ff612a982ace235c
+      internalID: 1334780044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_5_5
+      rect:
+        serializedVersion: 2
+        x: 3473
+        y: 1162
+        width: 127
+        height: 94
+      alignment: 9
+      pivot: {x: 0.48425198, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6926a82a60f8a24355224a55cb46302
+      internalID: -53828422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_5_6
+      rect:
+        serializedVersion: 2
+        x: 3604
+        y: 1162
+        width: 127
+        height: 94
+      alignment: 9
+      pivot: {x: 0.48425198, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed6c98426c093ab6a27e78e22efab80c
+      internalID: -1814863552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_5_7
+      rect:
+        serializedVersion: 2
+        x: 2815
+        y: 1047
+        width: 135
+        height: 83
+      alignment: 9
+      pivot: {x: 0.5148148, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2587a1daf218d6888f76a5688ec3a34
+      internalID: 490503195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_5_8
+      rect:
+        serializedVersion: 2
+        x: 2545
+        y: 1046
+        width: 131
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d82f08667fc843aff701c744a24f72f3
+      internalID: 506456015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_5_9
+      rect:
+        serializedVersion: 2
+        x: 3900
+        y: 1048
+        width: 132
+        height: 82
+      alignment: 9
+      pivot: {x: 0.5037879, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 455a7ec592a8940f25fd757b2d9b72a0
+      internalID: 1533019085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_5_10
+      rect:
+        serializedVersion: 2
+        x: 3093
+        y: 1047
+        width: 134
+        height: 83
+      alignment: 9
+      pivot: {x: 0.51119405, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6151a540d5eb814d4c7b52738e61ef5f
+      internalID: -993155153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_5_11
+      rect:
+        serializedVersion: 2
+        x: 2267
+        y: 1046
+        width: 135
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5148148, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 919c7f5c66345709a82e6b839cefbf95
+      internalID: -1905710176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_6_0
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 951
+        width: 125
+        height: 81
+      alignment: 9
+      pivot: {x: 0.524, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9539de3ec9b7e0967ece7af484890a0
+      internalID: 297834454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_6_1
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 951
+        width: 125
+        height: 81
+      alignment: 9
+      pivot: {x: 0.524, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71240d3ddd5f3ef0f92e46a0e5f735f3
+      internalID: -1366057677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_6_2
+      rect:
+        serializedVersion: 2
+        x: 1320
+        y: 951
+        width: 125
+        height: 81
+      alignment: 9
+      pivot: {x: 0.524, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1cc09e4d50b995fb041a39f1037c9a9
+      internalID: -848656932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_6_3
+      rect:
+        serializedVersion: 2
+        x: 1449
+        y: 951
+        width: 125
+        height: 81
+      alignment: 9
+      pivot: {x: 0.524, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c67c90ff9eb649125ebfb3fad3c51bcc
+      internalID: 2100988249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_6_4
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 951
+        width: 126
+        height: 81
+      alignment: 9
+      pivot: {x: 0.5277778, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fbc5f0afe776fd285c10ef2b803f89c
+      internalID: 1206144622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_6_5
+      rect:
+        serializedVersion: 2
+        x: 1578
+        y: 951
+        width: 125
+        height: 81
+      alignment: 9
+      pivot: {x: 0.524, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cf9d10a89073a78a7f349be205175c8
+      internalID: 793092269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_6_6
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 951
+        width: 125
+        height: 81
+      alignment: 9
+      pivot: {x: 0.524, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 318f2e60ba47324a26d1157669439c92
+      internalID: -1606312096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_6_7
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 951
+        width: 125
+        height: 81
+      alignment: 9
+      pivot: {x: 0.524, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dc797105462a5ffdaa486415c87ceeb
+      internalID: 444483081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_6_8
+      rect:
+        serializedVersion: 2
+        x: 1965
+        y: 951
+        width: 125
+        height: 81
+      alignment: 9
+      pivot: {x: 0.524, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64ecc8fe7a36c1f41905b98236c36dc2
+      internalID: 1721060951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_6_9
+      rect:
+        serializedVersion: 2
+        x: 2094
+        y: 951
+        width: 125
+        height: 81
+      alignment: 9
+      pivot: {x: 0.524, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aed1bd572c900f2d26b53f113df5a34b
+      internalID: 144116489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_6_10
+      rect:
+        serializedVersion: 2
+        x: 2223
+        y: 951
+        width: 125
+        height: 81
+      alignment: 9
+      pivot: {x: 0.524, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a828695079a4425bf9cb09fc48a9e8d
+      internalID: 610634187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_6_11
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 951
+        width: 126
+        height: 81
+      alignment: 9
+      pivot: {x: 0.5277778, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a26a2f088f9808ef6990d332199758f8
+      internalID: 2041935909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_7_0
+      rect:
+        serializedVersion: 2
+        x: 2513
+        y: 849
+        width: 125
+        height: 22
+      alignment: 9
+      pivot: {x: 0.492, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22fd8b99620b8aa87be745a2dfe5ec2d
+      internalID: 1305557474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_7_1
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 848
+        width: 125
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69f964cc0a2e533f918d11b9ecb96d2d
+      internalID: 667459965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_7_2
+      rect:
+        serializedVersion: 2
+        x: 2126
+        y: 848
+        width: 125
+        height: 23
+      alignment: 9
+      pivot: {x: 0.492, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dae6e067edaced69aa77a778657cf7bc
+      internalID: -609153445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_7_3
+      rect:
+        serializedVersion: 2
+        x: 2513
+        y: 849
+        width: 125
+        height: 22
+      alignment: 9
+      pivot: {x: 0.492, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb52530ef6184ecd8ed9bc3055563d7e
+      internalID: 1587588460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_7_4
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 848
+        width: 125
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98c90db0bd0239abb3bbcc19fc4b5d20
+      internalID: -2106853050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_7_5
+      rect:
+        serializedVersion: 2
+        x: 2126
+        y: 848
+        width: 125
+        height: 23
+      alignment: 9
+      pivot: {x: 0.492, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 687af87832800032ead1fc5a709f5ddf
+      internalID: 1032616316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_7_6
+      rect:
+        serializedVersion: 2
+        x: 2513
+        y: 849
+        width: 125
+        height: 22
+      alignment: 9
+      pivot: {x: 0.492, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d6b65e141116ac67e2516493e370c73
+      internalID: -391973615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_7_7
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 848
+        width: 125
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a57f08f56e778ee070b4a6fd03134a75
+      internalID: 1086586423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_7_8
+      rect:
+        serializedVersion: 2
+        x: 2126
+        y: 848
+        width: 125
+        height: 23
+      alignment: 9
+      pivot: {x: 0.492, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48a5e9cfe6e72221254678d502937bc7
+      internalID: -310560672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_7_9
+      rect:
+        serializedVersion: 2
+        x: 2513
+        y: 849
+        width: 125
+        height: 22
+      alignment: 9
+      pivot: {x: 0.492, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1449f2f34edb7c95840e4879f50d7034
+      internalID: -816097562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_7_10
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 848
+        width: 125
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d025e7f954af9393cfe9e488c97f6052
+      internalID: -34312164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_7_11
+      rect:
+        serializedVersion: 2
+        x: 2126
+        y: 848
+        width: 125
+        height: 23
+      alignment: 9
+      pivot: {x: 0.492, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9474a6ab33110b47b10fb80eedcba8f
+      internalID: 578890434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_8_0
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 891
+        width: 111
+        height: 55
+      alignment: 9
+      pivot: {x: 0.5135135, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65b9643755d31f50444336eebe824153
+      internalID: -1111521628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_8_1
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 890
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.51785713, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b98ecbc07af1379781ef5e00449e283e
+      internalID: 264498884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_8_2
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 889
+        width: 111
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5135135, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 557946863688d363678fdc62d133c693
+      internalID: -2005515951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_8_3
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 891
+        width: 111
+        height: 55
+      alignment: 9
+      pivot: {x: 0.5135135, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ba3455358f845557d1ccc1b9b8bce06
+      internalID: 1958692922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_8_4
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 890
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.51785713, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d6c2ab4f927e4c2bcd0a9a9566cc944
+      internalID: 729517015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_8_5
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 889
+        width: 111
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5135135, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fce630a856cb69adc00a944e0e5e541
+      internalID: -373595831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_8_6
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 891
+        width: 111
+        height: 55
+      alignment: 9
+      pivot: {x: 0.5135135, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d84c75b99bdff134bb02cb103ffa93ab
+      internalID: 989021980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_8_7
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 890
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.51785713, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80c53ef24eea1e72d8bd628700017c1e
+      internalID: -1071510307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_8_8
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 889
+        width: 111
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5135135, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 933481bd7864b0d51cedcf4d6b128a78
+      internalID: 1804598089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_8_9
+      rect:
+        serializedVersion: 2
+        x: 1991
+        y: 891
+        width: 111
+        height: 55
+      alignment: 9
+      pivot: {x: 0.5135135, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6368e30b2c50b8afd8240d028263465
+      internalID: 758860896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_8_10
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 890
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.51785713, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d902083ed540560ba27dbe03aa18e020
+      internalID: -791758004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_abajo_8_11
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 889
+        width: 111
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5135135, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7a045f6030b5468cf17c75f809abd2e
+      internalID: 2054194854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_1_0
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 826
+        width: 130
+        height: 45
+      alignment: 9
+      pivot: {x: 0.56153846, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38076127422c5f4ec350fab628974fbf
+      internalID: 475960797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_1_1
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 826
+        width: 131
+        height: 45
+      alignment: 9
+      pivot: {x: 0.5648855, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b202593d3b092b401fe5abf2cb11a6d
+      internalID: 678397961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_1_2
+      rect:
+        serializedVersion: 2
+        x: 2834
+        y: 892
+        width: 130
+        height: 54
+      alignment: 9
+      pivot: {x: 0.56153846, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb5384b365683da940855ed4c733f4cd
+      internalID: 2086815074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_1_3
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 821
+        width: 130
+        height: 50
+      alignment: 9
+      pivot: {x: 0.56153846, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ca09271935ce07792ba911d70f32edb
+      internalID: 1149690961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_1_4
+      rect:
+        serializedVersion: 2
+        x: 3773
+        y: 894
+        width: 131
+        height: 52
+      alignment: 9
+      pivot: {x: 0.5648855, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51e1b99ef2fcb47179d68a85f92d915d
+      internalID: 1035221858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_1_5
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 819
+        width: 130
+        height: 52
+      alignment: 9
+      pivot: {x: 0.56153846, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccd28973955c30662f73617eb823ff36
+      internalID: 1921273244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_1_6
+      rect:
+        serializedVersion: 2
+        x: 3370
+        y: 893
+        width: 130
+        height: 53
+      alignment: 9
+      pivot: {x: 0.56153846, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efb5d7bc53cb1b98f0db0e2bf7e2b310
+      internalID: 741931687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_1_7
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 820
+        width: 131
+        height: 51
+      alignment: 9
+      pivot: {x: 0.5648855, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 891841865e051a7cc23667c3065b81ed
+      internalID: -422679823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_1_8
+      rect:
+        serializedVersion: 2
+        x: 3504
+        y: 893
+        width: 130
+        height: 53
+      alignment: 9
+      pivot: {x: 0.56153846, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4e250080292194d84932f95534800ee
+      internalID: 12657626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_1_9
+      rect:
+        serializedVersion: 2
+        x: 2968
+        y: 892
+        width: 130
+        height: 54
+      alignment: 9
+      pivot: {x: 0.56153846, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5c29aed61a580eb0c033df67c4e18c5
+      internalID: 1049739299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_1_10
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 826
+        width: 131
+        height: 45
+      alignment: 9
+      pivot: {x: 0.5648855, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4758ae8b95de5712283b42354f56a25
+      internalID: 578833130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_1_11
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 826
+        width: 130
+        height: 45
+      alignment: 9
+      pivot: {x: 0.56153846, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d5429cc761242db4e1ef8acc68b9b60
+      internalID: -355429681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_2_0
+      rect:
+        serializedVersion: 2
+        x: 2487
+        y: 952
+        width: 130
+        height: 80
+      alignment: 9
+      pivot: {x: 0.44615385, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 391200af00a9d7f24915431d1dae97d6
+      internalID: 660761666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_2_1
+      rect:
+        serializedVersion: 2
+        x: 2621
+        y: 952
+        width: 130
+        height: 80
+      alignment: 9
+      pivot: {x: 0.44615385, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f5d46f37b4f141891217b6c46016d34
+      internalID: -848486606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_2_2
+      rect:
+        serializedVersion: 2
+        x: 3369
+        y: 1047
+        width: 131
+        height: 83
+      alignment: 9
+      pivot: {x: 0.4427481, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8e61261ea74890b36e0a2e5e1189801
+      internalID: -834093754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_2_3
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 951
+        width: 130
+        height: 81
+      alignment: 9
+      pivot: {x: 0.44615385, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c4966e4ff0fd5e249177a1e72cf815c
+      internalID: -62088840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_2_4
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 951
+        width: 130
+        height: 81
+      alignment: 9
+      pivot: {x: 0.44615385, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1682bfd24ea5af73dc9454bd7bb87cce
+      internalID: 284729839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_2_5
+      rect:
+        serializedVersion: 2
+        x: 2755
+        y: 952
+        width: 130
+        height: 80
+      alignment: 9
+      pivot: {x: 0.44615385, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ee53efdb288cb6803f14be1a0e9e70b
+      internalID: 2076853504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_2_6
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 950
+        width: 130
+        height: 82
+      alignment: 9
+      pivot: {x: 0.44615385, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 000df2b639d68f0fc8757743de4f3cd3
+      internalID: -1978377902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_2_7
+      rect:
+        serializedVersion: 2
+        x: 2889
+        y: 952
+        width: 130
+        height: 80
+      alignment: 9
+      pivot: {x: 0.44615385, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70b4c208870f5950ec478e80ed33140a
+      internalID: 710778155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_2_8
+      rect:
+        serializedVersion: 2
+        x: 3504
+        y: 1047
+        width: 130
+        height: 83
+      alignment: 9
+      pivot: {x: 0.44615385, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9b381d6295be4ec52df69dcb6ae9674
+      internalID: -341793140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_2_9
+      rect:
+        serializedVersion: 2
+        x: 2352
+        y: 952
+        width: 131
+        height: 80
+      alignment: 9
+      pivot: {x: 0.4427481, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e82e21fb9b9e1631974ef8304aa53722
+      internalID: -1420632362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_2_10
+      rect:
+        serializedVersion: 2
+        x: 3023
+        y: 952
+        width: 130
+        height: 80
+      alignment: 9
+      pivot: {x: 0.44615385, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7194a8d12b237a633d63156b1ca56df
+      internalID: -1015818129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_2_11
+      rect:
+        serializedVersion: 2
+        x: 3157
+        y: 952
+        width: 130
+        height: 80
+      alignment: 9
+      pivot: {x: 0.44615385, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 844a80a75f03773a31df7fdd610fc381
+      internalID: 1579213620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_3_0
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 950
+        width: 127
+        height: 82
+      alignment: 9
+      pivot: {x: 0.515748, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 354dcf6dcbdd3435cce3936137358454
+      internalID: 455353620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_3_1
+      rect:
+        serializedVersion: 2
+        x: 3769
+        y: 1047
+        width: 127
+        height: 83
+      alignment: 9
+      pivot: {x: 0.515748, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa0abfffc697410a97d70917b83e2a71
+      internalID: 2075118792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_3_2
+      rect:
+        serializedVersion: 2
+        x: 2136
+        y: 1041
+        width: 127
+        height: 89
+      alignment: 9
+      pivot: {x: 0.515748, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e83e77a9d9a8ae5dd93be291cf0113f
+      internalID: 838272025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_3_3
+      rect:
+        serializedVersion: 2
+        x: 1874
+        y: 1037
+        width: 127
+        height: 93
+      alignment: 9
+      pivot: {x: 0.515748, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c5d4a82df43f54b16c314ed2787a7c9
+      internalID: 1520229093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_3_4
+      rect:
+        serializedVersion: 2
+        x: 3735
+        y: 1162
+        width: 127
+        height: 94
+      alignment: 9
+      pivot: {x: 0.515748, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 480653cce9fcc2d61f2a85b28a3bf80f
+      internalID: -1419568481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_3_5
+      rect:
+        serializedVersion: 2
+        x: 3866
+        y: 1162
+        width: 127
+        height: 94
+      alignment: 9
+      pivot: {x: 0.515748, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72f1469eaad50f6862eff6746a27a28e
+      internalID: -1699571239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_3_6
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1036
+        width: 127
+        height: 94
+      alignment: 9
+      pivot: {x: 0.515748, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac6b2dbc857f24026f4e8f2b101f39fd
+      internalID: 308816725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_3_7
+      rect:
+        serializedVersion: 2
+        x: 2954
+        y: 1047
+        width: 135
+        height: 83
+      alignment: 9
+      pivot: {x: 0.48518518, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6367bedcb518faa5b442cac4cb6b60e
+      internalID: 801041647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_3_8
+      rect:
+        serializedVersion: 2
+        x: 2680
+        y: 1046
+        width: 131
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3803f03aa96ee5f61428c990af022c19
+      internalID: -443804542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_3_9
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 950
+        width: 132
+        height: 82
+      alignment: 9
+      pivot: {x: 0.49621212, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73b2156caa6503343cb21b4ffe5d28bf
+      internalID: 1983595961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_3_10
+      rect:
+        serializedVersion: 2
+        x: 3231
+        y: 1047
+        width: 134
+        height: 83
+      alignment: 9
+      pivot: {x: 0.48880598, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: feb73a83fd83e7ccbb9034aa3e01e49d
+      internalID: -291824664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_3_11
+      rect:
+        serializedVersion: 2
+        x: 2406
+        y: 1046
+        width: 135
+        height: 84
+      alignment: 9
+      pivot: {x: 0.48518518, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd764ca98b7bf2cdf3179c41d2fc88df
+      internalID: -1977002713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_4_0
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 820
+        width: 125
+        height: 51
+      alignment: 9
+      pivot: {x: 0.476, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b301eae5a67256b39c70ecac098ac4c
+      internalID: 1879688782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_4_1
+      rect:
+        serializedVersion: 2
+        x: 3421
+        y: 958
+        width: 125
+        height: 74
+      alignment: 9
+      pivot: {x: 0.476, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70b2fb99a9347d08782785520922854f
+      internalID: 1896981586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_4_2
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 875
+        width: 125
+        height: 71
+      alignment: 9
+      pivot: {x: 0.476, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a71f90386f233ffebc3f3ff902b2b8c
+      internalID: 619094585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_4_3
+      rect:
+        serializedVersion: 2
+        x: 3808
+        y: 960
+        width: 125
+        height: 72
+      alignment: 9
+      pivot: {x: 0.476, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deb2ef8ddd806a966592cd9a747b337f
+      internalID: -1149425747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_4_4
+      rect:
+        serializedVersion: 2
+        x: 3291
+        y: 958
+        width: 126
+        height: 74
+      alignment: 9
+      pivot: {x: 0.4722222, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1f2d5ab1edaddebf9a26a93df620c82
+      internalID: 886027180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_4_5
+      rect:
+        serializedVersion: 2
+        x: 3937
+        y: 960
+        width: 125
+        height: 72
+      alignment: 9
+      pivot: {x: 0.476, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f80efdeacdae38446c2181ab92382213
+      internalID: -2028979080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_4_6
+      rect:
+        serializedVersion: 2
+        x: 3550
+        y: 958
+        width: 125
+        height: 74
+      alignment: 9
+      pivot: {x: 0.476, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66c13c25ac3a2a58cedf9c742acfdb67
+      internalID: 2105324986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_4_7
+      rect:
+        serializedVersion: 2
+        x: 3679
+        y: 958
+        width: 125
+        height: 74
+      alignment: 9
+      pivot: {x: 0.476, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b850f5ef68043a7cc412a10a2a89bad
+      internalID: -1662690962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_4_8
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 876
+        width: 125
+        height: 70
+      alignment: 9
+      pivot: {x: 0.476, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6388e8e834ea0b11e15c27a181c532a3
+      internalID: 1440826883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_4_9
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 820
+        width: 125
+        height: 51
+      alignment: 9
+      pivot: {x: 0.476, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 152d1d516706223a5ec9c194373f0855
+      internalID: -1857403279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_4_10
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 820
+        width: 125
+        height: 51
+      alignment: 9
+      pivot: {x: 0.476, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 351aa71922a926f4fc39869f885b0654
+      internalID: 486944974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_4_11
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 820
+        width: 126
+        height: 51
+      alignment: 9
+      pivot: {x: 0.4722222, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93f789ebda58c3e8c9c52cdcf399a626
+      internalID: 923983387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_5_0
+      rect:
+        serializedVersion: 2
+        x: 2642
+        y: 849
+        width: 125
+        height: 22
+      alignment: 9
+      pivot: {x: 0.492, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb7b5654a919aac119cbacfa35899688
+      internalID: -166630768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_5_1
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 848
+        width: 125
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f9bcbcf06f3a37814a6741b8e1cb02f
+      internalID: -990890236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_5_2
+      rect:
+        serializedVersion: 2
+        x: 2384
+        y: 848
+        width: 125
+        height: 23
+      alignment: 9
+      pivot: {x: 0.492, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 644ff90dd351cced009ac63d6dad7d8f
+      internalID: -636598275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_5_3
+      rect:
+        serializedVersion: 2
+        x: 2642
+        y: 849
+        width: 125
+        height: 22
+      alignment: 9
+      pivot: {x: 0.492, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 737f0f6a1ca8a208d9f325ef7b7f62a4
+      internalID: 1486792228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_5_4
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 848
+        width: 125
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53fbf92aa3a8e3ec99a6794e9e81d58b
+      internalID: -1707534729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_5_5
+      rect:
+        serializedVersion: 2
+        x: 2384
+        y: 848
+        width: 125
+        height: 23
+      alignment: 9
+      pivot: {x: 0.492, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3202c8d95c1ad31ca0789a20c6ce2a33
+      internalID: 363526716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_5_6
+      rect:
+        serializedVersion: 2
+        x: 2642
+        y: 849
+        width: 125
+        height: 22
+      alignment: 9
+      pivot: {x: 0.492, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dbe6d0fd474d45b141afe012e6e8e32
+      internalID: -753592454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_5_7
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 848
+        width: 125
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 071f5f9474551b2017262ece265d42be
+      internalID: 1718032464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_5_8
+      rect:
+        serializedVersion: 2
+        x: 2384
+        y: 848
+        width: 125
+        height: 23
+      alignment: 9
+      pivot: {x: 0.492, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 154c76f5cf41c00737983f928f38d0ca
+      internalID: 1004033918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_5_9
+      rect:
+        serializedVersion: 2
+        x: 2642
+        y: 849
+        width: 125
+        height: 22
+      alignment: 9
+      pivot: {x: 0.492, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ccd1fea1db8ebf61638996162e8f87d
+      internalID: -1773323915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_5_10
+      rect:
+        serializedVersion: 2
+        x: 2255
+        y: 848
+        width: 125
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8140f5a556173cadc98d5e9a4c58a513
+      internalID: 2047851045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_5_11
+      rect:
+        serializedVersion: 2
+        x: 2384
+        y: 848
+        width: 125
+        height: 23
+      alignment: 9
+      pivot: {x: 0.492, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b03bd3e4a3713745f0ee08a70f8da2b5
+      internalID: -969304106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_6_0
+      rect:
+        serializedVersion: 2
+        x: 2106
+        y: 891
+        width: 111
+        height: 55
+      alignment: 9
+      pivot: {x: 0.5540541, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 354ebad01c5d700ea663484a3bc66f5f
+      internalID: -658539977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_6_1
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 890
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.55803573, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92ba5495690510c5592c1f3e4f1dcc44
+      internalID: 530760830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_6_2
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 889
+        width: 111
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5540541, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05c7a01102ffb5644afaed8dc9498083
+      internalID: -565727656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_6_3
+      rect:
+        serializedVersion: 2
+        x: 2221
+        y: 891
+        width: 111
+        height: 55
+      alignment: 9
+      pivot: {x: 0.5540541, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a8c60b031f6d84a65ec22e2b093be3b
+      internalID: 644378983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_6_4
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 890
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.55803573, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b742532cd9c797f4ca40cbab9c3e05b0
+      internalID: 1820523479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_6_5
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 889
+        width: 111
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5540541, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc28ebb94765d040c6919cf21c42f529
+      internalID: 1329509077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_6_6
+      rect:
+        serializedVersion: 2
+        x: 2336
+        y: 891
+        width: 111
+        height: 55
+      alignment: 9
+      pivot: {x: 0.5540541, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a49209e572327e071fb4cf84a3306a83
+      internalID: 473927082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_6_7
+      rect:
+        serializedVersion: 2
+        x: 1530
+        y: 890
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.55803573, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf5f967b53c57c339c934c23b7680831
+      internalID: -2044044748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_6_8
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 889
+        width: 111
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5540541, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f09dda35538a8e51506cb07dad2ccdc6
+      internalID: -1024936987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_6_9
+      rect:
+        serializedVersion: 2
+        x: 2451
+        y: 891
+        width: 111
+        height: 55
+      alignment: 9
+      pivot: {x: 0.5540541, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ef07959a560c9b6eb02e57cd8295f82
+      internalID: -647006976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_6_10
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 890
+        width: 112
+        height: 56
+      alignment: 9
+      pivot: {x: 0.55803573, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04c72b01f3b9aa2f675c177ec8ae7c4d
+      internalID: 2089483725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: maquina_arriba_6_11
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 889
+        width: 111
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5540541, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff391c740d1d050daa1fb84624f707a1
+      internalID: 1978104907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pared_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1686
+        width: 640
+        height: 360
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a52614df65f7a851c9408529e6943131
+      internalID: -800748762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pared_1
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 1686
+        width: 640
+        height: 360
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e8f55a1d8d98af698283295876d0ab6
+      internalID: -1811934238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pared_2
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 1686
+        width: 640
+        height: 360
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df2ded16cb7d6220c0e733292b5a1605
+      internalID: 633492091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_0
+      rect:
+        serializedVersion: 2
+        x: 2944
+        y: 1264
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9c66c390c526dab21dc762ba82ef3e3
+      internalID: 97823361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_1
+      rect:
+        serializedVersion: 2
+        x: 3111
+        y: 1264
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4dd54f6904a6d7d41704ab48cb12307
+      internalID: -397992361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_2
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 1262
+        width: 163
+        height: 124
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4284091e0564e3ff89117670fe270ce1
+      internalID: -148097325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_3
+      rect:
+        serializedVersion: 2
+        x: 3278
+        y: 1264
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad3e19d455273ab93eb8d7096e8757d4
+      internalID: -297638274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_4
+      rect:
+        serializedVersion: 2
+        x: 2276
+        y: 1263
+        width: 163
+        height: 123
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9cf37de13fff48c2871421cd8ffc0696
+      internalID: 773899910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_5
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 1392
+        width: 163
+        height: 132
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecdd377a64922fd6c1178d14287b08e0
+      internalID: 128611070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_6
+      rect:
+        serializedVersion: 2
+        x: 2108
+        y: 1545
+        width: 163
+        height: 137
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f43d94d512b19944a30621e4e1ab18d
+      internalID: -1407408469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_7
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 1391
+        width: 163
+        height: 133
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd02ab81e38de7d2625d6c3aa69b63a6
+      internalID: -1185762637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_8
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1543
+        width: 163
+        height: 139
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e07495d4980462da79f16ef1f2c178c
+      internalID: -560391143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_9
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1391
+        width: 163
+        height: 133
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab28ab7aeb935343b3531bbbbe14acd3
+      internalID: -889209776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_10
+      rect:
+        serializedVersion: 2
+        x: 3444
+        y: 1548
+        width: 163
+        height: 134
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91c93077f2cedd9f92fa67a98cef74e2
+      internalID: -1723444473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_11
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 1260
+        width: 163
+        height: 126
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e8ee9c8c57e74ab3f3ee693618cc6b9
+      internalID: -1203630870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_12
+      rect:
+        serializedVersion: 2
+        x: 2173
+        y: 1396
+        width: 163
+        height: 128
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27567b6d2d8cb9f8dbe5c6b450812757
+      internalID: -995399100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_13
+      rect:
+        serializedVersion: 2
+        x: 2275
+        y: 1545
+        width: 163
+        height: 137
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 669acfdbf22654024c783f5354f1972d
+      internalID: 1788914032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_14
+      rect:
+        serializedVersion: 2
+        x: 3445
+        y: 1264
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d45f87a0aa4a1e33d166fa426ce5ace6
+      internalID: -1003362316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_15
+      rect:
+        serializedVersion: 2
+        x: 3612
+        y: 1264
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5360d56794dde4ffe0bc17806697fa7
+      internalID: -1270076225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_16
+      rect:
+        serializedVersion: 2
+        x: 3779
+        y: 1264
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d559fededbf08c3e0a2188d688176d15
+      internalID: 1453817484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_agarrarse_17
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9e5b7cb2efb3181f76c8980d8399350
+      internalID: 422618424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_0
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba0a24efea6a8b36d5bf6d380e5d98aa
+      internalID: -1685784080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_1
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2868049c7d8097231072c66d71e2303e
+      internalID: 1332036703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_2
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 1262
+        width: 163
+        height: 124
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3d82d1fecb8cafef886c71817e86634
+      internalID: 1967477605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_3
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64081cc075e88ba76b190ae58ce3ea88
+      internalID: -2093625121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_4
+      rect:
+        serializedVersion: 2
+        x: 2443
+        y: 1263
+        width: 163
+        height: 123
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a897d41a21f4bfced40813b9a211a71
+      internalID: -362918962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_5
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 1392
+        width: 163
+        height: 132
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fb3fd47c8c89ff01fed426aa752cde4
+      internalID: -120615310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_6
+      rect:
+        serializedVersion: 2
+        x: 2442
+        y: 1545
+        width: 163
+        height: 137
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7f7dbfd003989bcc08e308db8544d68
+      internalID: -762814907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_7
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 1391
+        width: 163
+        height: 133
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1b570e4f952e62c10735cae77aad98c
+      internalID: -410172012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_8
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 1543
+        width: 163
+        height: 139
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb9f10a02b6bd19ce7f7e91a0653d40d
+      internalID: -1929707721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_9
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 1391
+        width: 163
+        height: 133
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71a6865a6521a9d07748210d8abe987d
+      internalID: -266503682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_10
+      rect:
+        serializedVersion: 2
+        x: 3611
+        y: 1548
+        width: 163
+        height: 134
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b1420f71a5447e79e0d8f1b47e147d6
+      internalID: -1015100784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_11
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 1260
+        width: 163
+        height: 126
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d8fd1920a0a3b1bf32cd7aee2792e20
+      internalID: -608972745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_12
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 1396
+        width: 163
+        height: 128
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2de69ce21ce22ea859095c4f64f71801
+      internalID: 1187017844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_13
+      rect:
+        serializedVersion: 2
+        x: 2609
+        y: 1545
+        width: 163
+        height: 137
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 375fd6093419c2309553b6327b559dfa
+      internalID: -650237554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_14
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c285b7e431661a12d0c2c7e14a7701e
+      internalID: -1320647553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_15
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe82a2185b2060a33f7bc7e756fadba8
+      internalID: 1248638956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_16
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c56d6ab7bf995f21c7f2e149af64439
+      internalID: 605075307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_dash_17
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28d4e4ab97bc18f8c1a6d6a47b5cd24c
+      internalID: -1947465368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_0
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 319b49550b768d0c7b95d4da30eceab7
+      internalID: 764980799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_1
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f349cacd3a804a61e4e212d8c19a24f1
+      internalID: 91820314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_2
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 1262
+        width: 163
+        height: 124
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7f05613284ff4d3134e1f366023aee3
+      internalID: -1229147929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_3
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b89f85c88d45c664c17129bba1f394f7
+      internalID: -462652655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_4
+      rect:
+        serializedVersion: 2
+        x: 2610
+        y: 1263
+        width: 163
+        height: 123
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dc44b07e15c267e0f69f59163db3e02
+      internalID: 84726768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_5
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 1392
+        width: 163
+        height: 132
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f413101d68dc7e9347612b22dc6c5436
+      internalID: 39124348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_6
+      rect:
+        serializedVersion: 2
+        x: 2776
+        y: 1545
+        width: 163
+        height: 137
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0763d74cc12b6dd6bfef9cfece9babbe
+      internalID: 655233783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_7
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1391
+        width: 163
+        height: 133
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f5f38732992eafcde242fbe76bdefedc
+      internalID: -584494646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_8
+      rect:
+        serializedVersion: 2
+        x: 1774
+        y: 1543
+        width: 163
+        height: 139
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05ba7f18750f61f713ba4fe22f0fc9cf
+      internalID: -76619824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_9
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 1391
+        width: 163
+        height: 133
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf15b35fd6043bb16e0278361da8bd81
+      internalID: -930952307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_10
+      rect:
+        serializedVersion: 2
+        x: 3778
+        y: 1548
+        width: 163
+        height: 134
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e6e8827bb877aaf81bd16c605c48739
+      internalID: 49389935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_11
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1260
+        width: 163
+        height: 126
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40f3061b86e443724ea4033931ba1b33
+      internalID: 1018564027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_12
+      rect:
+        serializedVersion: 2
+        x: 2507
+        y: 1396
+        width: 163
+        height: 128
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e428ee12192b8a194cfc5d9d3de492a
+      internalID: 241926502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_13
+      rect:
+        serializedVersion: 2
+        x: 2943
+        y: 1545
+        width: 163
+        height: 137
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f8b2e0e1c8c230e43071407634cfa67
+      internalID: 1919420104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_14
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8daeefc12dfde58e4c597948fb690b2
+      internalID: 1419845270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_15
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0281703877da151fcc3d7e194503631e
+      internalID: -984720209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_16
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b336aba3ed5d9c6deaf7aab70373778
+      internalID: -1885634311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_salto_17
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e25d713a5193f0ecff976546008a41d
+      internalID: -862450684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_0
+      rect:
+        serializedVersion: 2
+        x: 2173
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0ac38788f638167e62511726a3fa418
+      internalID: 732474260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_1
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9401b9bda7829fb7c78fd542bc1956c9
+      internalID: 1153681336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_2
+      rect:
+        serializedVersion: 2
+        x: 2109
+        y: 1262
+        width: 163
+        height: 124
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85cb9ff0e355773c5855528e112e5aba
+      internalID: 1759014686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_3
+      rect:
+        serializedVersion: 2
+        x: 2507
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9d7f7c17b66eddb1457da2d0ce3e988
+      internalID: -739885364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_4
+      rect:
+        serializedVersion: 2
+        x: 2777
+        y: 1263
+        width: 163
+        height: 123
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13cfc51612b5ebf2e0b247166aeee4ae
+      internalID: -64853988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_5
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 1392
+        width: 163
+        height: 132
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35805aa9ff0e4a7fc10fa52cdf3994bf
+      internalID: 1481966041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_6
+      rect:
+        serializedVersion: 2
+        x: 3110
+        y: 1545
+        width: 163
+        height: 137
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e9ce36c14eba1288fd9ad0d94dd2e8b
+      internalID: 631325757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_7
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 1391
+        width: 163
+        height: 133
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b0cf4ad231af6014d4e52f1414c22cb
+      internalID: 1464169471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_8
+      rect:
+        serializedVersion: 2
+        x: 1941
+        y: 1543
+        width: 163
+        height: 139
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c02d0c5c47d088893da2e2ab8da80c72
+      internalID: 1130960135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_9
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 1391
+        width: 163
+        height: 133
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9e92f61ff3d4ecbac507cb7da7fd8fb
+      internalID: 1282973081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_10
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1390
+        width: 163
+        height: 134
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e62f2b983bf457ae4e7d26fdd313a83
+      internalID: -1878297413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_11
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1260
+        width: 163
+        height: 126
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 700c8c0f664fd28c86c1e2d9ec804af7
+      internalID: 235574003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_12
+      rect:
+        serializedVersion: 2
+        x: 2674
+        y: 1396
+        width: 163
+        height: 128
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57680f29afeb6f81e6b765ed5b7a7698
+      internalID: 1824967768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_13
+      rect:
+        serializedVersion: 2
+        x: 3277
+        y: 1545
+        width: 163
+        height: 137
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24a3bd6806367a380375905625e0332e
+      internalID: -1311383160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_14
+      rect:
+        serializedVersion: 2
+        x: 2674
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8fcf4e84a3882b9b7860d7fcc1182fb
+      internalID: -1759506932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_15
+      rect:
+        serializedVersion: 2
+        x: 2841
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3c2c125a22257f3dfdd2c19756f145a
+      internalID: -174453354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_16
+      rect:
+        serializedVersion: 2
+        x: 3008
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96af3c5b8fd77b2f87dff854610b8dda
+      internalID: -1719059093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tutorial_switch_17
+      rect:
+        serializedVersion: 2
+        x: 3175
+        y: 1134
+        width: 163
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49079755, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53eb5e83dcaa84030b3aac46013dcb4a
+      internalID: -575675300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a49d000ae84f77b4abcb03613d25aa28
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      maquina_abajo_1_0: 1248324907
+      maquina_abajo_1_1: -1811478383
+      maquina_abajo_1_10: -1060495042
+      maquina_abajo_1_11: -1373432147
+      maquina_abajo_1_2: 1859048973
+      maquina_abajo_1_3: -382277436
+      maquina_abajo_1_4: 567634074
+      maquina_abajo_1_5: 86844601
+      maquina_abajo_1_6: -1828761372
+      maquina_abajo_1_7: 2078793879
+      maquina_abajo_1_8: 1674830251
+      maquina_abajo_1_9: -1464643933
+      maquina_abajo_2_0: -899775064
+      maquina_abajo_2_1: -1914748565
+      maquina_abajo_2_10: 1345500747
+      maquina_abajo_2_11: -1482189215
+      maquina_abajo_2_2: -1679425029
+      maquina_abajo_2_3: -26229719
+      maquina_abajo_2_4: -896860330
+      maquina_abajo_2_5: 1785074405
+      maquina_abajo_2_6: 1464908302
+      maquina_abajo_2_7: -895560558
+      maquina_abajo_2_8: -1428718558
+      maquina_abajo_2_9: 491764711
+      maquina_abajo_3_0: -471187060
+      maquina_abajo_3_1: -966840617
+      maquina_abajo_3_10: -491428388
+      maquina_abajo_3_11: -1635755768
+      maquina_abajo_3_2: 45839439
+      maquina_abajo_3_3: 1013081572
+      maquina_abajo_3_4: 2044268554
+      maquina_abajo_3_5: -1728701044
+      maquina_abajo_3_6: -68253774
+      maquina_abajo_3_7: 384984258
+      maquina_abajo_3_8: -2131912154
+      maquina_abajo_3_9: 1173173117
+      maquina_abajo_4_0: 1756201027
+      maquina_abajo_4_1: -230950837
+      maquina_abajo_4_10: 1132734155
+      maquina_abajo_4_11: -1488803101
+      maquina_abajo_4_2: 840410009
+      maquina_abajo_4_3: 2090854529
+      maquina_abajo_4_4: -1808592033
+      maquina_abajo_4_5: 20451357
+      maquina_abajo_4_6: 67664172
+      maquina_abajo_4_7: -1974457890
+      maquina_abajo_4_8: -1455672131
+      maquina_abajo_4_9: 495111800
+      maquina_abajo_5_0: 2012401920
+      maquina_abajo_5_1: 44601791
+      maquina_abajo_5_10: -993155153
+      maquina_abajo_5_11: -1905710176
+      maquina_abajo_5_2: -1572821353
+      maquina_abajo_5_3: -1687599973
+      maquina_abajo_5_4: 1334780044
+      maquina_abajo_5_5: -53828422
+      maquina_abajo_5_6: -1814863552
+      maquina_abajo_5_7: 490503195
+      maquina_abajo_5_8: 506456015
+      maquina_abajo_5_9: 1533019085
+      maquina_abajo_6_0: 297834454
+      maquina_abajo_6_1: -1366057677
+      maquina_abajo_6_10: 610634187
+      maquina_abajo_6_11: 2041935909
+      maquina_abajo_6_2: -848656932
+      maquina_abajo_6_3: 2100988249
+      maquina_abajo_6_4: 1206144622
+      maquina_abajo_6_5: 793092269
+      maquina_abajo_6_6: -1606312096
+      maquina_abajo_6_7: 444483081
+      maquina_abajo_6_8: 1721060951
+      maquina_abajo_6_9: 144116489
+      maquina_abajo_7_0: 1305557474
+      maquina_abajo_7_1: 667459965
+      maquina_abajo_7_10: -34312164
+      maquina_abajo_7_11: 578890434
+      maquina_abajo_7_2: -609153445
+      maquina_abajo_7_3: 1587588460
+      maquina_abajo_7_4: -2106853050
+      maquina_abajo_7_5: 1032616316
+      maquina_abajo_7_6: -391973615
+      maquina_abajo_7_7: 1086586423
+      maquina_abajo_7_8: -310560672
+      maquina_abajo_7_9: -816097562
+      maquina_abajo_8_0: -1111521628
+      maquina_abajo_8_1: 264498884
+      maquina_abajo_8_10: -791758004
+      maquina_abajo_8_11: 2054194854
+      maquina_abajo_8_2: -2005515951
+      maquina_abajo_8_3: 1958692922
+      maquina_abajo_8_4: 729517015
+      maquina_abajo_8_5: -373595831
+      maquina_abajo_8_6: 989021980
+      maquina_abajo_8_7: -1071510307
+      maquina_abajo_8_8: 1804598089
+      maquina_abajo_8_9: 758860896
+      maquina_arriba_1_0: 475960797
+      maquina_arriba_1_1: 678397961
+      maquina_arriba_1_10: 578833130
+      maquina_arriba_1_11: -355429681
+      maquina_arriba_1_2: 2086815074
+      maquina_arriba_1_3: 1149690961
+      maquina_arriba_1_4: 1035221858
+      maquina_arriba_1_5: 1921273244
+      maquina_arriba_1_6: 741931687
+      maquina_arriba_1_7: -422679823
+      maquina_arriba_1_8: 12657626
+      maquina_arriba_1_9: 1049739299
+      maquina_arriba_2_0: 660761666
+      maquina_arriba_2_1: -848486606
+      maquina_arriba_2_10: -1015818129
+      maquina_arriba_2_11: 1579213620
+      maquina_arriba_2_2: -834093754
+      maquina_arriba_2_3: -62088840
+      maquina_arriba_2_4: 284729839
+      maquina_arriba_2_5: 2076853504
+      maquina_arriba_2_6: -1978377902
+      maquina_arriba_2_7: 710778155
+      maquina_arriba_2_8: -341793140
+      maquina_arriba_2_9: -1420632362
+      maquina_arriba_3_0: 455353620
+      maquina_arriba_3_1: 2075118792
+      maquina_arriba_3_10: -291824664
+      maquina_arriba_3_11: -1977002713
+      maquina_arriba_3_2: 838272025
+      maquina_arriba_3_3: 1520229093
+      maquina_arriba_3_4: -1419568481
+      maquina_arriba_3_5: -1699571239
+      maquina_arriba_3_6: 308816725
+      maquina_arriba_3_7: 801041647
+      maquina_arriba_3_8: -443804542
+      maquina_arriba_3_9: 1983595961
+      maquina_arriba_4_0: 1879688782
+      maquina_arriba_4_1: 1896981586
+      maquina_arriba_4_10: 486944974
+      maquina_arriba_4_11: 923983387
+      maquina_arriba_4_2: 619094585
+      maquina_arriba_4_3: -1149425747
+      maquina_arriba_4_4: 886027180
+      maquina_arriba_4_5: -2028979080
+      maquina_arriba_4_6: 2105324986
+      maquina_arriba_4_7: -1662690962
+      maquina_arriba_4_8: 1440826883
+      maquina_arriba_4_9: -1857403279
+      maquina_arriba_5_0: -166630768
+      maquina_arriba_5_1: -990890236
+      maquina_arriba_5_10: 2047851045
+      maquina_arriba_5_11: -969304106
+      maquina_arriba_5_2: -636598275
+      maquina_arriba_5_3: 1486792228
+      maquina_arriba_5_4: -1707534729
+      maquina_arriba_5_5: 363526716
+      maquina_arriba_5_6: -753592454
+      maquina_arriba_5_7: 1718032464
+      maquina_arriba_5_8: 1004033918
+      maquina_arriba_5_9: -1773323915
+      maquina_arriba_6_0: -658539977
+      maquina_arriba_6_1: 530760830
+      maquina_arriba_6_10: 2089483725
+      maquina_arriba_6_11: 1978104907
+      maquina_arriba_6_2: -565727656
+      maquina_arriba_6_3: 644378983
+      maquina_arriba_6_4: 1820523479
+      maquina_arriba_6_5: 1329509077
+      maquina_arriba_6_6: 473927082
+      maquina_arriba_6_7: -2044044748
+      maquina_arriba_6_8: -1024936987
+      maquina_arriba_6_9: -647006976
+      pared_0: -800748762
+      pared_1: -1811934238
+      pared_2: 633492091
+      tutorial_agarrarse_0: 97823361
+      tutorial_agarrarse_1: -397992361
+      tutorial_agarrarse_10: -1723444473
+      tutorial_agarrarse_11: -1203630870
+      tutorial_agarrarse_12: -995399100
+      tutorial_agarrarse_13: 1788914032
+      tutorial_agarrarse_14: -1003362316
+      tutorial_agarrarse_15: -1270076225
+      tutorial_agarrarse_16: 1453817484
+      tutorial_agarrarse_17: 422618424
+      tutorial_agarrarse_2: -148097325
+      tutorial_agarrarse_3: -297638274
+      tutorial_agarrarse_4: 773899910
+      tutorial_agarrarse_5: 128611070
+      tutorial_agarrarse_6: -1407408469
+      tutorial_agarrarse_7: -1185762637
+      tutorial_agarrarse_8: -560391143
+      tutorial_agarrarse_9: -889209776
+      tutorial_dash_0: -1685784080
+      tutorial_dash_1: 1332036703
+      tutorial_dash_10: -1015100784
+      tutorial_dash_11: -608972745
+      tutorial_dash_12: 1187017844
+      tutorial_dash_13: -650237554
+      tutorial_dash_14: -1320647553
+      tutorial_dash_15: 1248638956
+      tutorial_dash_16: 605075307
+      tutorial_dash_17: -1947465368
+      tutorial_dash_2: 1967477605
+      tutorial_dash_3: -2093625121
+      tutorial_dash_4: -362918962
+      tutorial_dash_5: -120615310
+      tutorial_dash_6: -762814907
+      tutorial_dash_7: -410172012
+      tutorial_dash_8: -1929707721
+      tutorial_dash_9: -266503682
+      tutorial_salto_0: 764980799
+      tutorial_salto_1: 91820314
+      tutorial_salto_10: 49389935
+      tutorial_salto_11: 1018564027
+      tutorial_salto_12: 241926502
+      tutorial_salto_13: 1919420104
+      tutorial_salto_14: 1419845270
+      tutorial_salto_15: -984720209
+      tutorial_salto_16: -1885634311
+      tutorial_salto_17: -862450684
+      tutorial_salto_2: -1229147929
+      tutorial_salto_3: -462652655
+      tutorial_salto_4: 84726768
+      tutorial_salto_5: 39124348
+      tutorial_salto_6: 655233783
+      tutorial_salto_7: -584494646
+      tutorial_salto_8: -76619824
+      tutorial_salto_9: -930952307
+      tutorial_switch_0: 732474260
+      tutorial_switch_1: 1153681336
+      tutorial_switch_10: -1878297413
+      tutorial_switch_11: 235574003
+      tutorial_switch_12: 1824967768
+      tutorial_switch_13: -1311383160
+      tutorial_switch_14: -1759506932
+      tutorial_switch_15: -174453354
+      tutorial_switch_16: -1719059093
+      tutorial_switch_17: -575675300
+      tutorial_switch_2: 1759014686
+      tutorial_switch_3: -739885364
+      tutorial_switch_4: -64853988
+      tutorial_switch_5: 1481966041
+      tutorial_switch_6: 631325757
+      tutorial_switch_7: 1464169471
+      tutorial_switch_8: 1130960135
+      tutorial_switch_9: 1282973081
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

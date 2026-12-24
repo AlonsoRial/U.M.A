@@ -1,0 +1,375 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 587a3043b6b902142ab0dbf3ce7e7b9b, type: 3}
+  m_Name: Catalogo
+  m_EditorClassIdentifier: Uma25.Editor::Uma25.EditorTools.Catalogo
+  piezas:
+  - nombre: Muro
+    grupo: 0
+    prefab: {fileID: 0}
+    tile: {fileID: 11400000, guid: d48e0c310f538d342a84226d0ab5f4c1, type: 2}
+    uso: Suelo y paredes. Elige solo bordes y esquinas; el interior se oscurece.
+    origen: TilesSet/Tileset UMA_diffusemap.png
+    medidas: {x: 1, y: 1}
+    cuadros: 1
+  - nombre: Agarre
+    grupo: 0
+    prefab: {fileID: 0}
+    tile: {fileID: 11400000, guid: 8d5f5cdf196f3924aaf7dd2970027f34, type: 2}
+    uso: 'Igual que Muro, con franjas amarillas en los lados: UMA se cuelga y salta de pared en pared.'
+    origen: TilesSet/Tileset UMA_diffusemap.png
+    medidas: {x: 1, y: 1}
+    cuadros: 1
+  - nombre: Rojo
+    grupo: 0
+    prefab: {fileID: 0}
+    tile: {fileID: 11400000, guid: 4d3078c74e6055040b001411257eba2e, type: 2}
+    uso: "S\xF3lido con la polaridad roja (la inicial). Tambi\xE9n se puede agarrar."
+    origen: Switch/pk_redplattaform_tile.png
+    medidas: {x: 1, y: 1}
+    cuadros: 1
+  - nombre: Azul
+    grupo: 0
+    prefab: {fileID: 0}
+    tile: {fileID: 11400000, guid: 9d77d64edefd8924fa11eedca5eb9e0c, type: 2}
+    uso: "S\xF3lido con la polaridad azul. Tambi\xE9n se puede agarrar."
+    origen: Switch/pk_blueplattaform_tile.png
+    medidas: {x: 1, y: 1}
+    cuadros: 1
+  - nombre: Pinchos_Arriba
+    grupo: 1
+    prefab: {fileID: 0}
+    tile: {fileID: 11400000, guid: 1f484d5631eeb244bb9a40948a4b4dc7, type: 2}
+    uso: 'Pinchos fijos. Se pintan: 100 pinchos cuestan lo mismo que uno.'
+    origen: hz_pinchos/hz_pinchos idel3-Sheet.png
+    medidas: {x: 1, y: 1}
+    cuadros: 40
+  - nombre: Pinchos_Abajo
+    grupo: 1
+    prefab: {fileID: 0}
+    tile: {fileID: 11400000, guid: 82021a97f64f45249b8af1f320bc55ae, type: 2}
+    uso: 'Pinchos fijos. Se pintan: 100 pinchos cuestan lo mismo que uno.'
+    origen: hz_pinchos/hz_pinchos idel3-Sheet.png
+    medidas: {x: 1, y: 1}
+    cuadros: 40
+  - nombre: Pinchos_Izquierda
+    grupo: 1
+    prefab: {fileID: 0}
+    tile: {fileID: 11400000, guid: 9ac349349dec4b7478d60d8cf04be2bb, type: 2}
+    uso: 'Pinchos fijos. Se pintan: 100 pinchos cuestan lo mismo que uno.'
+    origen: hz_pinchos/hz_pinchos idel3-Sheet.png
+    medidas: {x: 1, y: 1}
+    cuadros: 40
+  - nombre: Pinchos_Derecha
+    grupo: 1
+    prefab: {fileID: 0}
+    tile: {fileID: 11400000, guid: c172de8524f3dc743b77bc1e41baab14, type: 2}
+    uso: 'Pinchos fijos. Se pintan: 100 pinchos cuestan lo mismo que uno.'
+    origen: hz_pinchos/hz_pinchos idel3-Sheet.png
+    medidas: {x: 1, y: 1}
+    cuadros: 40
+  - nombre: Sierra
+    grupo: 1
+    prefab: {fileID: 8513965490812215000, guid: 51cf72c86924e594b936ccdd3e606085, type: 3}
+    tile: {fileID: 0}
+    uso: Mata al tocarla. Con Destino distinto de (0,0) va y viene; Periodo es el tiempo de ida y vuelta.
+    origen: hz_sierra/Sierras spritesheet.png
+    medidas: {x: 2, y: 2}
+    cuadros: 14
+  - nombre: Pinchos_Ritmo
+    grupo: 1
+    prefab: {fileID: 8865314432130700210, guid: 5ecbb04a408953f49b8afa47fbd3bd81, type: 3}
+    tile: {fileID: 0}
+    uso: Pinchos que salen y se esconden; asoman un poco antes de salir. Van justo encima de un suelo.
+    origen: hz_pinchos/hz_pinchos idel3-Sheet.png
+    medidas: {x: 2, y: 1}
+    cuadros: 40
+  - nombre: Tuberia
+    grupo: 1
+    prefab: {fileID: 1861773097283628140, guid: e5da05c6ea4758d4f980101a8741dfe2, type: 3}
+    tile: {fileID: 0}
+    uso: "Se calienta, arde y se enfr\xEDa. Se pone sobre casillas de Muro: el suelo lo hace el muro."
+    origen: "hz_tuber\xEDas/Tuberia caliente -Sheet.png"
+    medidas: {x: 3, y: 1}
+    cuadros: 33
+  - nombre: Piston
+    grupo: 1
+    prefab: {fileID: 839689864844077789, guid: 469923f2d16471d4d96c53390f3faaa6, type: 3}
+    tile: {fileID: 0}
+    uso: "Tiembla, cae y aplasta. Destino es cu\xE1nto baja. Se coloca con la cabeza arriba."
+    origen: hz_pistones/hz_Piston_Grande_Prepara.png
+    medidas: {x: 3, y: 1.5}
+    cuadros: 14
+  - nombre: Torreta
+    grupo: 1
+    prefab: {fileID: 9217841451069306560, guid: 228fbcb18e2afee47beabd4598e4fb5a, type: 3}
+    tile: {fileID: 0}
+    uso: Apunta si ve a UMA, avisa 0,4 s y dispara. Los bloques le tapan la vista.
+    origen: "hz_torreta/hz_Torreta Ca\xF1on Disparo-Sheet.png"
+    medidas: {x: 1, y: 2}
+    cuadros: 8
+  - nombre: Plataforma
+    grupo: 2
+    prefab: {fileID: 5768349586397325783, guid: 2d02722261f2e2c4cb0ac0ded3a220c1, type: 3}
+    tile: {fileID: 0}
+    uso: Va y viene llevando a UMA. Destino = recorrido.
+    origen: PlataformaMovimiento/pk_plataform_tile_diffuse.png
+    medidas: {x: 3, y: 1}
+    cuadros: 1
+  - nombre: Punto_Control
+    grupo: 2
+    prefab: {fileID: 6769976159850739640, guid: 2f30818fba2614148bf174e1e2dfac4b, type: 3}
+    tile: {fileID: 0}
+    uso: Punto de control. Su base va a la altura del suelo.
+    origen: UMA_Checkpoint/Checkpoint-Sheet.png
+    medidas: {x: 3, y: 1}
+    cuadros: 10
+  - nombre: Tornillo
+    grupo: 2
+    prefab: {fileID: 727503004536628672, guid: d2781434d5020d94298a0c3957e2b276, type: 3}
+    tile: {fileID: 0}
+    uso: "Recogible: +3 s de bater\xEDa. El original tra\xEDa el dibujo sin usar."
+    origen: hz_torreta/Tornillo-Sheet.png
+    medidas: {x: 0.5, y: 0.5}
+    cuadros: 8
+  - nombre: Ascensor
+    grupo: 2
+    prefab: {fileID: 7314831056162145622, guid: f5559f85cccfd6f42900ab6ae7992aab, type: 3}
+    tile: {fileID: 0}
+    uso: Salida del nivel. Su base va a la altura del suelo.
+    origen: Ascensor 2/Ascensor-Sheet.png
+    medidas: {x: 4, y: 6}
+    cuadros: 40
+  - nombre: Bichejo
+    grupo: 2
+    prefab: {fileID: 7542328619782405641, guid: b0cddb19dde65c4479dc7874d34522f6, type: 3}
+    tile: {fileID: 0}
+    uso: "Ambiente: huye cuando UMA se acerca. Volt\xE9alo con Flip X."
+    origen: LIttle_UMA/Sprites
+    medidas: {x: 1.5, y: 2}
+    cuadros: 20
+  - nombre: Maquina_Suelo_1
+    grupo: 3
+    prefab: {fileID: 362420485384481877, guid: ba7b53e2dfa88d54ebee483af4e2ced0, type: 3}
+    tile: {fileID: 0}
+    uso: Maquinaria apoyada en el suelo. Capas Cercana y Media.
+    origen: BG1/Bg_Animado_Abajo_1-Sheet.png
+    medidas: {x: 5.75, y: 3.90625}
+    cuadros: 12
+  - nombre: Maquina_Suelo_2
+    grupo: 3
+    prefab: {fileID: 5445008563204477875, guid: c1e916ce27fb905408a14d49f8136802, type: 3}
+    tile: {fileID: 0}
+    uso: Maquinaria apoyada en el suelo. Capas Cercana y Media.
+    origen: BG1/Bg_Animado_Abajo_2-Sheet.png
+    medidas: {x: 8.875, y: 4.875}
+    cuadros: 12
+  - nombre: Maquina_Suelo_3
+    grupo: 3
+    prefab: {fileID: 2378918021435250052, guid: ad19b87913c9de44d867605d98f4e14a, type: 3}
+    tile: {fileID: 0}
+    uso: Maquinaria apoyada en el suelo. Capas Cercana y Media.
+    origen: BG1/Bg_Animado_Abajo_3-Sheet.png
+    medidas: {x: 4.0625, y: 1.40625}
+    cuadros: 12
+  - nombre: Maquina_Suelo_4
+    grupo: 3
+    prefab: {fileID: 3561974446537457367, guid: 7fb713c10f8b97442a1edc96f5d81d26, type: 3}
+    tile: {fileID: 0}
+    uso: Maquinaria apoyada en el suelo. Capas Cercana y Media.
+    origen: BG1/Bg_Animado_Abajo_4-Sheet.png
+    medidas: {x: 4.0625, y: 2.90625}
+    cuadros: 12
+  - nombre: Maquina_Suelo_5
+    grupo: 3
+    prefab: {fileID: 2318013844418082501, guid: cb4dccd62d973834aa54218c9df18ed0, type: 3}
+    tile: {fileID: 0}
+    uso: Maquinaria apoyada en el suelo. Capas Cercana y Media.
+    origen: BG1/Bg_Animado_Abajo_5-Sheet.png
+    medidas: {x: 3.96875, y: 2.5625}
+    cuadros: 12
+  - nombre: Maquina_Suelo_6
+    grupo: 3
+    prefab: {fileID: 7641704265759051404, guid: 9c01c932d6822244db11c9c192082a55, type: 3}
+    tile: {fileID: 0}
+    uso: Maquinaria apoyada en el suelo. Capas Cercana y Media.
+    origen: BG1/Bg_Animado_Abajo_6-Sheet.png
+    medidas: {x: 3.90625, y: 2.53125}
+    cuadros: 12
+  - nombre: Maquina_Suelo_7
+    grupo: 3
+    prefab: {fileID: 8134022101555085629, guid: 6324a4d2add0872418a52e0fca1ecf38, type: 3}
+    tile: {fileID: 0}
+    uso: Maquinaria apoyada en el suelo. Capas Cercana y Media.
+    origen: BG1/Bg_Animado_Abajo_7-Sheet.png
+    medidas: {x: 3.90625, y: 0.6875}
+    cuadros: 12
+  - nombre: Maquina_Suelo_8
+    grupo: 3
+    prefab: {fileID: 3644031298618886559, guid: bceaa4840c026404495997885b2dbd4c, type: 3}
+    tile: {fileID: 0}
+    uso: Maquinaria apoyada en el suelo. Capas Cercana y Media.
+    origen: BG1/Bg_Animado_Abajo_8-Sheet.png
+    medidas: {x: 3.46875, y: 1.71875}
+    cuadros: 12
+  - nombre: Maquina_Techo_1
+    grupo: 4
+    prefab: {fileID: 1127346617485267747, guid: 58997b269ffb3a54189f463c032b8a44, type: 3}
+    tile: {fileID: 0}
+    uso: Maquinaria colgada del techo. Capas Cercana y Media.
+    origen: BG1/Bg_Animado_Arriba_1-Sheet.png
+    medidas: {x: 4.0625, y: 1.40625}
+    cuadros: 12
+  - nombre: Maquina_Techo_2
+    grupo: 4
+    prefab: {fileID: 8336425790759518439, guid: 648b30dd6c531e34caad21414b7664d9, type: 3}
+    tile: {fileID: 0}
+    uso: Maquinaria colgada del techo. Capas Cercana y Media.
+    origen: BG1/Bg_Animado_Arriba_2-Sheet.png
+    medidas: {x: 4.0625, y: 2.5}
+    cuadros: 12
+  - nombre: Maquina_Techo_3
+    grupo: 4
+    prefab: {fileID: 7346118360099438327, guid: 72a5efa59a222244e927791ccfcbf19f, type: 3}
+    tile: {fileID: 0}
+    uso: Maquinaria colgada del techo. Capas Cercana y Media.
+    origen: BG1/Bg_Animado_Arriba_3-Sheet.png
+    medidas: {x: 3.96875, y: 2.5625}
+    cuadros: 12
+  - nombre: Maquina_Techo_4
+    grupo: 4
+    prefab: {fileID: 1472245598886452230, guid: 76d7dc3629dac9844a3f275de3b6456d, type: 3}
+    tile: {fileID: 0}
+    uso: Maquinaria colgada del techo. Capas Cercana y Media.
+    origen: BG1/Bg_Animado_Arriba_4-Sheet.png
+    medidas: {x: 3.90625, y: 1.59375}
+    cuadros: 12
+  - nombre: Maquina_Techo_5
+    grupo: 4
+    prefab: {fileID: 1787877416335986744, guid: f67f0207fded573479bea01890405a87, type: 3}
+    tile: {fileID: 0}
+    uso: Maquinaria colgada del techo. Capas Cercana y Media.
+    origen: BG1/Bg_Animado_Arriba_5-Sheet.png
+    medidas: {x: 3.90625, y: 0.6875}
+    cuadros: 12
+  - nombre: Maquina_Techo_6
+    grupo: 4
+    prefab: {fileID: 5807512514090856939, guid: a52471f019728a1449bef8d4e07fe177, type: 3}
+    tile: {fileID: 0}
+    uso: Maquinaria colgada del techo. Capas Cercana y Media.
+    origen: BG1/Bg_Animado_Arriba_6-Sheet.png
+    medidas: {x: 3.46875, y: 1.71875}
+    cuadros: 12
+  - nombre: Pared_1
+    grupo: 5
+    prefab: {fileID: 5122446590704460949, guid: 8f264e6420d7df043806b773c1b59207, type: 3}
+    tile: {fileID: 0}
+    uso: Pared de 20 x 11,25 casillas que encaja con las otras dos. Capa Lejana.
+    origen: BG2/BG_Tileable_sheet.png
+    medidas: {x: 20, y: 11.25}
+    cuadros: 1
+  - nombre: Pared_2
+    grupo: 5
+    prefab: {fileID: 7044498385614259477, guid: 6e0ceb25290986a458edc0527b07a38c, type: 3}
+    tile: {fileID: 0}
+    uso: Pared de 20 x 11,25 casillas que encaja con las otras dos. Capa Lejana.
+    origen: BG2/BG_Tileable_sheet.png
+    medidas: {x: 20, y: 11.25}
+    cuadros: 1
+  - nombre: Pared_3
+    grupo: 5
+    prefab: {fileID: 7696852057808403417, guid: 5b490f82bc5d3234db9ebb7a329076bf, type: 3}
+    tile: {fileID: 0}
+    uso: Pared de 20 x 11,25 casillas que encaja con las otras dos. Capa Lejana.
+    origen: BG2/BG_Tileable_sheet.png
+    medidas: {x: 20, y: 11.25}
+    cuadros: 1
+  - nombre: Planta_Colgante
+    grupo: 6
+    prefab: {fileID: 235164646261079766, guid: 039955704e06d564690259b7f891f53d, type: 3}
+    tile: {fileID: 0}
+    uso: Cuelga de un borde. Capa Juego.
+    origen: TilesSet/Tileset UMA_diffusemap.png
+    medidas: {x: 1.3125, y: 1.9375}
+    cuadros: 1
+  - nombre: Hierba
+    grupo: 6
+    prefab: {fileID: 6953165116926189961, guid: 96eda05adb8e6f04bb63ebdded1c6e75, type: 3}
+    tile: {fileID: 0}
+    uso: Tapa el canto de una casilla de suelo. Capa Juego.
+    origen: TilesSet/Tileset UMA_diffusemap.png
+    medidas: {x: 1.3125, y: 0.90625}
+    cuadros: 1
+  - nombre: Arbusto
+    grupo: 6
+    prefab: {fileID: 7765901825591207886, guid: edc676ea1d2825842a23d8626d24a393, type: 3}
+    tile: {fileID: 0}
+    uso: Mata de 3x3. Queda bien en la capa Delante.
+    origen: TilesSet/Tileset UMA_diffusemap.png
+    medidas: {x: 2.9375, y: 2.90625}
+    cuadros: 1
+  - nombre: Viga
+    grupo: 5
+    prefab: {fileID: 285035990887720575, guid: ffccce4b0b0640541a65b93388dd04aa, type: 3}
+    tile: {fileID: 0}
+    uso: "Columna met\xE1lica. Est\xEDrala con Size (modo Tiled). Capa Juego o Cercana."
+    origen: TilesSet/Tileset UMA_diffusemap.png
+    medidas: {x: 1, y: 1}
+    cuadros: 1
+  - nombre: Lampara_Techo
+    grupo: 7
+    prefab: {fileID: 361752766921464401, guid: 9688a5cccc815f14680a58c456596608, type: 3}
+    tile: {fileID: 0}
+    uso: "L\xE1mpara con luz real. Pocas a la vez en pantalla: cada luz cuesta."
+    origen: TilesSet/Tileset UMA_diffusemap.png
+    medidas: {x: 0.75, y: 0.25}
+    cuadros: 1
+  - nombre: Lampara_Muro
+    grupo: 7
+    prefab: {fileID: 7059817112392349894, guid: ad8fb5c8d300bfe44af7b7aca9981451, type: 3}
+    tile: {fileID: 0}
+    uso: "L\xE1mpara de pared con luz real."
+    origen: TilesSet/Tileset UMA_diffusemap.png
+    medidas: {x: 0.8125, y: 0.6875}
+    cuadros: 1
+  - nombre: Tutorial_Salto
+    grupo: 8
+    prefab: {fileID: 416893138900858642, guid: 0d7b94fea34e5de4199c621feaefe064, type: 3}
+    tile: {fileID: 0}
+    uso: "Pantalla que ense\xF1a la tecla. Capa Cercana."
+    origen: Tutoriales/sprites/Tutorial_Salto-Sheet.png
+    medidas: {x: 5.09375, y: 3.8125}
+    cuadros: 18
+  - nombre: Tutorial_Dash
+    grupo: 8
+    prefab: {fileID: 202112962763501978, guid: 41b1a3f4dfde9a14cbf2d9b1c923ef18, type: 3}
+    tile: {fileID: 0}
+    uso: "Pantalla que ense\xF1a la tecla. Capa Cercana."
+    origen: Tutoriales/sprites/Tutorial_Dash-Sheet.png
+    medidas: {x: 5.09375, y: 3.8125}
+    cuadros: 18
+  - nombre: Tutorial_Agarrarse
+    grupo: 8
+    prefab: {fileID: 2202523813750907159, guid: dd75f9557a9cc21408e2dfeffb6e24f2, type: 3}
+    tile: {fileID: 0}
+    uso: "Pantalla que ense\xF1a la tecla. Capa Cercana."
+    origen: Tutoriales/sprites/Tutorial_Agarrarse-Sheet.png
+    medidas: {x: 5.09375, y: 3.8125}
+    cuadros: 18
+  - nombre: Tutorial_Cambio
+    grupo: 8
+    prefab: {fileID: 4190810874614686700, guid: cdd20efb813e9f6418e48aca8f78f835, type: 3}
+    tile: {fileID: 0}
+    uso: "Pantalla que ense\xF1a la tecla. Capa Cercana."
+    origen: Tutoriales/sprites/Tutorial_Cambio-Sheet.png
+    medidas: {x: 5.09375, y: 3.8125}
+    cuadros: 18

@@ -1,0 +1,1 @@
+{ "name": "Uma25.Tests", "rootNamespace": "Uma25.Tests", "references": ["Uma25", "Uma25.Editor", "UnityEngine.TestRunner", "UnityEditor.TestRunner"], "includePlatforms": ["Editor"], "overrideReferences": true, "precompiledReferences": ["nunit.framework.dll"], "autoReferenced": false, "defineConstraints": ["UNITY_INCLUDE_TESTS"] }

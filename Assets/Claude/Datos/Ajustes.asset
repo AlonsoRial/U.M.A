@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41019e03b4680454da2e0a08d42b9c1c, type: 3}
+  m_Name: Ajustes
+  m_EditorClassIdentifier: Uma25::Uma25.Ajustes
+  velCorrer: 9
+  acelSuelo: 110
+  acelAire: 70
+  frenoExceso: 30
+  alturaSalto: 3.5
+  tiempoCima: 0.36
+  alturaDoble: 2.5
+  gravedadCaida: 1.5
+  caidaMax: 19
+  corteSalto: 0.45
+  umbralCima: 3.5
+  coyote: 0.1
+  buffer: 0.12
+  saltosAire: 1
+  tiempoAgarre: 1
+  velResbalar: 4
+  saltoMuro: {x: 9.5, y: 17}
+  bloqueoMuro: 0.14
+  coyoteMuro: 0.1
+  velDash: 24
+  tiempoDash: 0.16
+  pausaDash: 0.04
+  esperaDash: 0.25
+  correccionEsquina: 0.4

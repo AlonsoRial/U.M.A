@@ -167,13 +167,13 @@ public class MovimientosPruebas : MonoBehaviour
         //Velocidad normal del jugador mientras no est� saltando en la parez
         if (!saltandoParez)
         {
-            rigidbody2.velocity = new Vector2(vector2.x * velocidadX, rigidbody2.velocity.y);
+            rigidbody2.linearVelocity = new Vector2(vector2.x * velocidadX, rigidbody2.linearVelocity.y);
         }
 
 
-        if (rigidbody2.velocity.y < 0)
+        if (rigidbody2.linearVelocity.y < 0)
         {
-            rigidbody2.velocity = new Vector2(velocidadXCaida * vector2.x, rigidbody2.velocity.y); //la velocidad horizontal cuando el jugador caiga
+            rigidbody2.linearVelocity = new Vector2(velocidadXCaida * vector2.x, rigidbody2.linearVelocity.y); //la velocidad horizontal cuando el jugador caiga
             rigidbody2.gravityScale += Time.deltaTime * gravedadCaida; //se le suma la gravedad
         }
 
@@ -184,7 +184,7 @@ public class MovimientosPruebas : MonoBehaviour
         //DASH
         if (botonDash && dashRestantes > 0)
         {
-            rigidbody2.velocity = new Vector2(direcionDash * velocidadDash, 0);
+            rigidbody2.linearVelocity = new Vector2(direcionDash * velocidadDash, 0);
 
             StartCoroutine(Espera());
 
@@ -194,14 +194,14 @@ public class MovimientosPruebas : MonoBehaviour
         if (enMuro)
         {
 
-            rigidbody2.velocity = new Vector2(rigidbody2.velocity.x, Mathf.Clamp(rigidbody2.velocity.y, -0, float.MaxValue));
+            rigidbody2.linearVelocity = new Vector2(rigidbody2.linearVelocity.x, Mathf.Clamp(rigidbody2.linearVelocity.y, -0, float.MaxValue));
         }
 
         //si la velocidad de caida sobrepasa a la maxima, la maxima velocidad de caida ser� la velocidad de caida
-        if (rigidbody2.velocity.y < MAX_Velocidad_Caida)
+        if (rigidbody2.linearVelocity.y < MAX_Velocidad_Caida)
         {
 
-            rigidbody2.velocity = new Vector2(rigidbody2.velocity.x, MAX_Velocidad_Caida);
+            rigidbody2.linearVelocity = new Vector2(rigidbody2.linearVelocity.x, MAX_Velocidad_Caida);
         }
 
     }
@@ -264,15 +264,15 @@ public class MovimientosPruebas : MonoBehaviour
         if (callbackContext.started && EstaEnTierra())
         {
             //EN TEORIA, AQUI SE LLAMA LA ANIMACION DE PREPARACION
-            rigidbody2.velocity = new Vector2(rigidbody2.velocity.x, fuerzaSalto);
+            rigidbody2.linearVelocity = new Vector2(rigidbody2.linearVelocity.x, fuerzaSalto);
 
         }
 
         //Regula el salto apra hacerlo regulable
-        if (callbackContext.canceled && rigidbody2.velocity.y > 0)
+        if (callbackContext.canceled && rigidbody2.linearVelocity.y > 0)
         {
 
-            rigidbody2.velocity = new Vector2(rigidbody2.velocity.x, rigidbody2.velocity.y / fuerzaDetencionSalto);
+            rigidbody2.linearVelocity = new Vector2(rigidbody2.linearVelocity.x, rigidbody2.linearVelocity.y / fuerzaDetencionSalto);
 
 
         }
@@ -287,9 +287,9 @@ public class MovimientosPruebas : MonoBehaviour
         if (callbackContext.started && botonSaltoDoble && saltosDoblesRestantes != 0)
         {
             //EN TEORIA, AQUI SE LLAMA LA ANIMACION DE PREPARACION
-            rigidbody2.velocity = new Vector2(0, 0); //la velocidad pasar� a ser 0
+            rigidbody2.linearVelocity = new Vector2(0, 0); //la velocidad pasar� a ser 0
 
-            rigidbody2.AddForce(new Vector2(rigidbody2.velocity.x, fuerzaSaltoDoble), ForceMode2D.Impulse); // se le aplica una fuerza para la nueva velocidad
+            rigidbody2.AddForce(new Vector2(rigidbody2.linearVelocity.x, fuerzaSaltoDoble), ForceMode2D.Impulse); // se le aplica una fuerza para la nueva velocidad
             botonSaltoDoble = false; //deja  de poder hacer el doble salto
             saltosDoblesRestantes--; //un salto menos
         }
@@ -299,7 +299,7 @@ public class MovimientosPruebas : MonoBehaviour
         if (callbackContext.started && EstaEnMuro() && enMuro)
         {
             //la velocidad pasa a ser a la de la fuerza del salto, se le invierte el input de horizontal para el giro del jugador
-            rigidbody2.velocity = new Vector2(fuerzaSaltoPared.x * -vector2.x, fuerzaSaltoPared.y);
+            rigidbody2.linearVelocity = new Vector2(fuerzaSaltoPared.x * -vector2.x, fuerzaSaltoPared.y);
             StartCoroutine(TiempoSaltoParez()); //llamada al hilo
         }
 

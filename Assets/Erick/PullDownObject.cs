@@ -4,9 +4,9 @@ using System.Collections;
 [RequireComponent(typeof(Rigidbody2D))]
 public class PullDownObject : MonoBehaviour
 {
-    public float cooldown = 2f;              // Tiempo entre caídas
+    public float cooldown = 2f;              // Tiempo entre caï¿½das
     public float returnSpeed = 5f;           // Velocidad de regreso
-    public bool isPulledUp = true;           // ¿Está arriba?
+    public bool isPulledUp = true;           // ï¿½Estï¿½ arriba?
 
     private Vector2 startPos;
     private Rigidbody2D rb;
@@ -25,7 +25,7 @@ public class PullDownObject : MonoBehaviour
     {
         if (isReturning)
         {
-            // Movimiento hacia arriba sin física
+            // Movimiento hacia arriba sin fï¿½sica
             transform.position = Vector2.MoveTowards(transform.position, startPos, returnSpeed * Time.deltaTime);
 
             if (Vector2.Distance(transform.position, startPos) < 0.01f)
@@ -41,7 +41,7 @@ public class PullDownObject : MonoBehaviour
     private IEnumerator StartCooldown()
     {
         yield return new WaitForSeconds(cooldown);
-        // Iniciar caída
+        // Iniciar caï¿½da
         isPulledUp = false;
         rb.gravityScale = 3f; // Activar gravedad
         distanceTraveled = 0f;
@@ -52,9 +52,9 @@ public class PullDownObject : MonoBehaviour
         if (!isPulledUp && collision.collider.CompareTag("Pullup"))
         {
             rb.gravityScale = 0f;
-            rb.velocity = Vector2.zero;
+            rb.linearVelocity = Vector2.zero;
             distanceTraveled = startPos.y - transform.position.y;
-            Debug.Log("Distancia de caída: " + distanceTraveled.ToString("F2") + " unidades");
+            Debug.Log("Distancia de caï¿½da: " + distanceTraveled.ToString("F2") + " unidades");
 
             isReturning = true;
         }

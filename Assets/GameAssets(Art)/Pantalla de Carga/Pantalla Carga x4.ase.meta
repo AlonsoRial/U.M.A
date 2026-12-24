@@ -8,6 +8,7 @@ ScriptedImporter:
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
+  importerVersion: 2
   textureImporterSettings:
     alphaSource: 1
     mipMapMode: 0
@@ -42,7 +43,9 @@ ScriptedImporter:
     cubemapConvolution: 0
     seamlessCubemap: 0
     alphaIsTransparency: 1
+    spriteTessellationMethod: 0
     spriteTessellationDetail: -1
+    spriteGeometrySubdivision: 0
     textureType: 8
     textureShape: 1
     singleChannelComponent: 0
@@ -83,6 +86,8 @@ ScriptedImporter:
     generateAnimationClips: 1
     addSortingGroup: 1
     addShadowCasters: 0
+    generateIndividualEvents: 1
+    generateSpriteAtlas: 1
   asepriteImporterSettings:
     fileImportMode: 1
     importHiddenLayers: 0
@@ -96,15 +101,16 @@ ScriptedImporter:
     generateAnimationClips: 1
     addSortingGroup: 1
     addShadowCasters: 0
-  importFileNodeState: 1
+    generateIndividualEvents: 1
+    generateSpriteAtlas: 1
   platformSettingsDirtyTick: 638820568414266920
-  textureAssetName: 
   singleSpriteImportData:
   - name: 
     originalName: 
     pivot: {x: 0, y: 0}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 0
@@ -126,6 +132,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -146,6 +153,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 2572
@@ -166,6 +174,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 5140
@@ -186,6 +195,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 7708
@@ -206,6 +216,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 10276
@@ -226,6 +237,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 12844
@@ -246,6 +258,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -266,6 +279,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 2572
@@ -286,6 +300,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 5140
@@ -306,6 +321,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 7708
@@ -326,6 +342,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 10276
@@ -346,6 +363,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 12844
@@ -366,6 +384,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -386,6 +405,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 2572
@@ -406,6 +426,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 5140
@@ -426,6 +447,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 7708
@@ -446,6 +468,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 10276
@@ -466,6 +489,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 12844
@@ -486,6 +510,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -506,6 +531,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 2572
@@ -526,6 +552,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 5140
@@ -546,6 +573,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 7708
@@ -566,6 +594,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 10276
@@ -586,6 +615,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 12844
@@ -606,6 +636,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -626,6 +657,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 2572
@@ -646,6 +678,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 5140
@@ -666,6 +699,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 7708
@@ -686,6 +720,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 10276
@@ -706,6 +741,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 12844
@@ -726,6 +762,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -746,6 +783,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 2572
@@ -766,6 +804,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 5140
@@ -786,6 +825,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 7708
@@ -806,6 +846,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 10276
@@ -826,6 +867,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 12844
@@ -846,6 +888,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -866,6 +909,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 2572
@@ -886,6 +930,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 5140
@@ -906,6 +951,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 7708
@@ -926,6 +972,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 10276
@@ -946,6 +993,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 12844
@@ -966,6 +1014,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -986,6 +1035,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 2572
@@ -1006,6 +1056,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 5140
@@ -1026,6 +1077,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 7708
@@ -1046,6 +1098,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 10276
@@ -1066,6 +1119,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0.054973822}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 12844
@@ -1082,15 +1136,21 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 12844, y: 10756}
   spriteSheetImportData: []
+  tileSetImportData: []
   asepriteLayers:
   - layerIndex: 0
-    guid: -1224281943
+    uuid:
+      value0: 3458854541
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: -836112755
     name: Pantalla Carga x4
     layerFlags: 0
     layerType: 0
     blendMode: 0
     cells:
-    - name: Pantalla Carga x4_Frame_0
+    - name: Frame_0
       frameIndex: 0
       additiveSortOrder: 0
       cellRect:
@@ -1099,7 +1159,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 9b76fac31fc7a434d8cf97bdf742edbf
-    - name: Pantalla Carga x4_Frame_1
+    - name: Frame_1
       frameIndex: 1
       additiveSortOrder: 0
       cellRect:
@@ -1108,7 +1168,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 0e5ce47b2bb6e2248a95c36d326df015
-    - name: Pantalla Carga x4_Frame_2
+    - name: Frame_2
       frameIndex: 2
       additiveSortOrder: 0
       cellRect:
@@ -1117,7 +1177,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: dd00f643471b0c0429389f82f1a93bef
-    - name: Pantalla Carga x4_Frame_3
+    - name: Frame_3
       frameIndex: 3
       additiveSortOrder: 0
       cellRect:
@@ -1126,7 +1186,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 47b85b465c4aa7a46a5c818708d5c56c
-    - name: Pantalla Carga x4_Frame_4
+    - name: Frame_4
       frameIndex: 4
       additiveSortOrder: 0
       cellRect:
@@ -1135,7 +1195,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: df10b894b819b484cb20ba9174d5b4e1
-    - name: Pantalla Carga x4_Frame_5
+    - name: Frame_5
       frameIndex: 5
       additiveSortOrder: 0
       cellRect:
@@ -1144,7 +1204,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 443f6019b1002c541b84e69fade3a8b6
-    - name: Pantalla Carga x4_Frame_6
+    - name: Frame_6
       frameIndex: 6
       additiveSortOrder: 0
       cellRect:
@@ -1153,7 +1213,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: ba0128e1f4b5d4040bc1359ee6b4d39d
-    - name: Pantalla Carga x4_Frame_7
+    - name: Frame_7
       frameIndex: 7
       additiveSortOrder: 0
       cellRect:
@@ -1162,7 +1222,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 271798b4be62c9641a4b758df0a67697
-    - name: Pantalla Carga x4_Frame_8
+    - name: Frame_8
       frameIndex: 8
       additiveSortOrder: 0
       cellRect:
@@ -1171,7 +1231,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 94dfe27a4420c5744a7f777e0662dd4b
-    - name: Pantalla Carga x4_Frame_9
+    - name: Frame_9
       frameIndex: 9
       additiveSortOrder: 0
       cellRect:
@@ -1180,7 +1240,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: a3d9f926f8cd3d742a2a2549a7a5af02
-    - name: Pantalla Carga x4_Frame_10
+    - name: Frame_10
       frameIndex: 10
       additiveSortOrder: 0
       cellRect:
@@ -1189,7 +1249,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: b40a40ca4b9e9b6498a4f6510190650a
-    - name: Pantalla Carga x4_Frame_11
+    - name: Frame_11
       frameIndex: 11
       additiveSortOrder: 0
       cellRect:
@@ -1198,7 +1258,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: d849898974e649149804d0db3a7932e2
-    - name: Pantalla Carga x4_Frame_12
+    - name: Frame_12
       frameIndex: 12
       additiveSortOrder: 0
       cellRect:
@@ -1207,7 +1267,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: bcd96c3bc63a19940bdda4cd79d4afbe
-    - name: Pantalla Carga x4_Frame_13
+    - name: Frame_13
       frameIndex: 13
       additiveSortOrder: 0
       cellRect:
@@ -1216,7 +1276,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 48913ccf7313bf74a9174509c830c558
-    - name: Pantalla Carga x4_Frame_14
+    - name: Frame_14
       frameIndex: 14
       additiveSortOrder: 0
       cellRect:
@@ -1225,7 +1285,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 478f7b42660d24b45bdb5b40086e173e
-    - name: Pantalla Carga x4_Frame_15
+    - name: Frame_15
       frameIndex: 15
       additiveSortOrder: 0
       cellRect:
@@ -1234,7 +1294,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 0504be800414ef5478763d3c8cab1c8f
-    - name: Pantalla Carga x4_Frame_16
+    - name: Frame_16
       frameIndex: 16
       additiveSortOrder: 0
       cellRect:
@@ -1243,7 +1303,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 645a0490813996b40bb14832e4204458
-    - name: Pantalla Carga x4_Frame_17
+    - name: Frame_17
       frameIndex: 17
       additiveSortOrder: 0
       cellRect:
@@ -1252,7 +1312,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: b400c5348b5e4104f905baf5fd6d3f57
-    - name: Pantalla Carga x4_Frame_18
+    - name: Frame_18
       frameIndex: 18
       additiveSortOrder: 0
       cellRect:
@@ -1261,7 +1321,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: d9ffdb9c15cdecd4f8d302be53016ee1
-    - name: Pantalla Carga x4_Frame_19
+    - name: Frame_19
       frameIndex: 19
       additiveSortOrder: 0
       cellRect:
@@ -1270,7 +1330,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: c3539194c311b0f40bb2e1818095270f
-    - name: Pantalla Carga x4_Frame_20
+    - name: Frame_20
       frameIndex: 20
       additiveSortOrder: 0
       cellRect:
@@ -1279,7 +1339,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: b6d7a6ee58fb519459e1152385077f74
-    - name: Pantalla Carga x4_Frame_21
+    - name: Frame_21
       frameIndex: 21
       additiveSortOrder: 0
       cellRect:
@@ -1288,7 +1348,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 3685b9155a559d8469dbbc5cd991ae68
-    - name: Pantalla Carga x4_Frame_22
+    - name: Frame_22
       frameIndex: 22
       additiveSortOrder: 0
       cellRect:
@@ -1297,7 +1357,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 8e5846d80b1d3914ead5e3271ae0c651
-    - name: Pantalla Carga x4_Frame_23
+    - name: Frame_23
       frameIndex: 23
       additiveSortOrder: 0
       cellRect:
@@ -1306,7 +1366,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 1d632f430d11bbf498bc0cb7092c7414
-    - name: Pantalla Carga x4_Frame_24
+    - name: Frame_24
       frameIndex: 24
       additiveSortOrder: 0
       cellRect:
@@ -1315,7 +1375,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 2ac4343cc29a6aa43b89677e09512ffa
-    - name: Pantalla Carga x4_Frame_25
+    - name: Frame_25
       frameIndex: 25
       additiveSortOrder: 0
       cellRect:
@@ -1324,7 +1384,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 346b1067fd12be74abd71f4624078fdc
-    - name: Pantalla Carga x4_Frame_26
+    - name: Frame_26
       frameIndex: 26
       additiveSortOrder: 0
       cellRect:
@@ -1333,7 +1393,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 3cd4a26beecc2b64a978bb545661ffb5
-    - name: Pantalla Carga x4_Frame_27
+    - name: Frame_27
       frameIndex: 27
       additiveSortOrder: 0
       cellRect:
@@ -1342,7 +1402,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 6013f2ad7083117458ac6844aab4974c
-    - name: Pantalla Carga x4_Frame_28
+    - name: Frame_28
       frameIndex: 28
       additiveSortOrder: 0
       cellRect:
@@ -1351,7 +1411,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 6086ceec164ee604c9b24f1591a94f77
-    - name: Pantalla Carga x4_Frame_29
+    - name: Frame_29
       frameIndex: 29
       additiveSortOrder: 0
       cellRect:
@@ -1360,7 +1420,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 6edfff013f6252d4f8260fe4d18e270c
-    - name: Pantalla Carga x4_Frame_30
+    - name: Frame_30
       frameIndex: 30
       additiveSortOrder: 0
       cellRect:
@@ -1369,7 +1429,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: efa92853a13ae694da68ea49600c0865
-    - name: Pantalla Carga x4_Frame_31
+    - name: Frame_31
       frameIndex: 31
       additiveSortOrder: 0
       cellRect:
@@ -1378,7 +1438,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 21949fb769c844745af8adb647b620af
-    - name: Pantalla Carga x4_Frame_32
+    - name: Frame_32
       frameIndex: 32
       additiveSortOrder: 0
       cellRect:
@@ -1387,7 +1447,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 2698a489d5bc839439e689ba13717637
-    - name: Pantalla Carga x4_Frame_33
+    - name: Frame_33
       frameIndex: 33
       additiveSortOrder: 0
       cellRect:
@@ -1396,7 +1456,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: ec20ff7bd3da0fe459a5eee821a43063
-    - name: Pantalla Carga x4_Frame_34
+    - name: Frame_34
       frameIndex: 34
       additiveSortOrder: 0
       cellRect:
@@ -1405,7 +1465,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: af7ec882b5434c74db3a311fb459db4d
-    - name: Pantalla Carga x4_Frame_35
+    - name: Frame_35
       frameIndex: 35
       additiveSortOrder: 0
       cellRect:
@@ -1414,7 +1474,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: e9c307ff9b800db4f84815b20b328ac8
-    - name: Pantalla Carga x4_Frame_36
+    - name: Frame_36
       frameIndex: 36
       additiveSortOrder: 0
       cellRect:
@@ -1423,7 +1483,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 94629499ecb678d4bb033a2b9fac455a
-    - name: Pantalla Carga x4_Frame_37
+    - name: Frame_37
       frameIndex: 37
       additiveSortOrder: 0
       cellRect:
@@ -1432,7 +1492,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 752c601f703931341a21c5353e2e3dde
-    - name: Pantalla Carga x4_Frame_38
+    - name: Frame_38
       frameIndex: 38
       additiveSortOrder: 0
       cellRect:
@@ -1441,7 +1501,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 3eabc026dfa30da418604d2f70049f28
-    - name: Pantalla Carga x4_Frame_39
+    - name: Frame_39
       frameIndex: 39
       additiveSortOrder: 0
       cellRect:
@@ -1450,7 +1510,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 42a2bbadbfd63654f85848be46eb8b08
-    - name: Pantalla Carga x4_Frame_40
+    - name: Frame_40
       frameIndex: 40
       additiveSortOrder: 0
       cellRect:
@@ -1459,7 +1519,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 32bee853f7835c14f974df015eff7d78
-    - name: Pantalla Carga x4_Frame_41
+    - name: Frame_41
       frameIndex: 41
       additiveSortOrder: 0
       cellRect:
@@ -1468,7 +1528,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 639b82c348ad2ce4aadcb400aa6e2ad6
-    - name: Pantalla Carga x4_Frame_42
+    - name: Frame_42
       frameIndex: 42
       additiveSortOrder: 0
       cellRect:
@@ -1477,7 +1537,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: b5cf199bbd66c88448ec46f6488b12c1
-    - name: Pantalla Carga x4_Frame_43
+    - name: Frame_43
       frameIndex: 43
       additiveSortOrder: 0
       cellRect:
@@ -1486,7 +1546,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 4d5720798d3c80a449d4e10f2e305cc4
-    - name: Pantalla Carga x4_Frame_44
+    - name: Frame_44
       frameIndex: 44
       additiveSortOrder: 0
       cellRect:
@@ -1495,7 +1555,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 53d3932aa548cb448a3b2f2e41c20768
-    - name: Pantalla Carga x4_Frame_45
+    - name: Frame_45
       frameIndex: 45
       additiveSortOrder: 0
       cellRect:
@@ -1504,7 +1564,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: 144d1681a2c536a4fa7dd7e2cd4d3d6b
-    - name: Pantalla Carga x4_Frame_46
+    - name: Frame_46
       frameIndex: 46
       additiveSortOrder: 0
       cellRect:
@@ -1513,7 +1573,7 @@ ScriptedImporter:
         width: 2560
         height: 1528
       spriteId: f616790d9b11f904b98e5b98ee6eae66
-    - name: Pantalla Carga x4_Frame_47
+    - name: Frame_47
       frameIndex: 47
       additiveSortOrder: 0
       cellRect:
@@ -1523,7 +1583,10 @@ ScriptedImporter:
         height: 1528
       spriteId: a7a9b6a7fa6329f40bc6caf45ce5d4c9
     linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
     parentIndex: -1
+  tileSets: []
   platformSettings:
   - name: DefaultTexturePlatform
     overridden: 0
@@ -1551,5 +1614,5 @@ ScriptedImporter:
     androidETC2FallbackOverride: 0
   generatePhysicsShape: 0
   secondarySpriteTextures: []
-  spritePackingTag: 
+  previousTextureSize: {x: 16384, y: 16384}
   canvasSize: {x: 2560, y: 1440}

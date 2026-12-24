@@ -1,0 +1,33 @@
+{
+  "name": "Controles",
+  "maps": [ { "name": "Juego", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0001",
+    "actions": [
+      { "name": "Mover", "type": "Value", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0010", "expectedControlType": "Vector2", "processors": "", "interactions": "", "initialStateCheck": true },
+      { "name": "Salto", "type": "Button", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0011", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+      { "name": "Dash", "type": "Button", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0012", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+      { "name": "Cambio", "type": "Button", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0013", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false },
+      { "name": "Pausa", "type": "Button", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0014", "expectedControlType": "Button", "processors": "", "interactions": "", "initialStateCheck": false }
+    ],
+    "bindings": [
+      { "name": "Flechas", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0100", "path": "2DVector", "interactions": "", "processors": "", "groups": "", "action": "Mover", "isComposite": true, "isPartOfComposite": false },
+      { "name": "left", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0101", "path": "<Keyboard>/leftArrow", "interactions": "", "processors": "", "groups": "", "action": "Mover", "isComposite": false, "isPartOfComposite": true },
+      { "name": "right", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0102", "path": "<Keyboard>/rightArrow", "interactions": "", "processors": "", "groups": "", "action": "Mover", "isComposite": false, "isPartOfComposite": true },
+      { "name": "AD", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0103", "path": "2DVector", "interactions": "", "processors": "", "groups": "", "action": "Mover", "isComposite": true, "isPartOfComposite": false },
+      { "name": "left", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0104", "path": "<Keyboard>/a", "interactions": "", "processors": "", "groups": "", "action": "Mover", "isComposite": false, "isPartOfComposite": true },
+      { "name": "right", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0105", "path": "<Keyboard>/d", "interactions": "", "processors": "", "groups": "", "action": "Mover", "isComposite": false, "isPartOfComposite": true },
+      { "name": "", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0106", "path": "<Gamepad>/leftStick", "interactions": "", "processors": "", "groups": "", "action": "Mover", "isComposite": false, "isPartOfComposite": false },
+      { "name": "", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0107", "path": "<Gamepad>/dpad", "interactions": "", "processors": "", "groups": "", "action": "Mover", "isComposite": false, "isPartOfComposite": false },
+      { "name": "", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0110", "path": "<Keyboard>/upArrow", "interactions": "", "processors": "", "groups": "", "action": "Salto", "isComposite": false, "isPartOfComposite": false },
+      { "name": "", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0111", "path": "<Keyboard>/space", "interactions": "", "processors": "", "groups": "", "action": "Salto", "isComposite": false, "isPartOfComposite": false },
+      { "name": "", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0112", "path": "<Gamepad>/buttonSouth", "interactions": "", "processors": "", "groups": "", "action": "Salto", "isComposite": false, "isPartOfComposite": false },
+      { "name": "", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0120", "path": "<Keyboard>/z", "interactions": "", "processors": "", "groups": "", "action": "Dash", "isComposite": false, "isPartOfComposite": false },
+      { "name": "", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0121", "path": "<Keyboard>/leftShift", "interactions": "", "processors": "", "groups": "", "action": "Dash", "isComposite": false, "isPartOfComposite": false },
+      { "name": "", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0122", "path": "<Gamepad>/buttonWest", "interactions": "", "processors": "", "groups": "", "action": "Dash", "isComposite": false, "isPartOfComposite": false },
+      { "name": "", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0130", "path": "<Keyboard>/x", "interactions": "", "processors": "", "groups": "", "action": "Cambio", "isComposite": false, "isPartOfComposite": false },
+      { "name": "", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0131", "path": "<Gamepad>/buttonNorth", "interactions": "", "processors": "", "groups": "", "action": "Cambio", "isComposite": false, "isPartOfComposite": false },
+      { "name": "", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0140", "path": "<Keyboard>/escape", "interactions": "", "processors": "", "groups": "", "action": "Pausa", "isComposite": false, "isPartOfComposite": false },
+      { "name": "", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0141", "path": "<Keyboard>/p", "interactions": "", "processors": "", "groups": "", "action": "Pausa", "isComposite": false, "isPartOfComposite": false },
+      { "name": "", "id": "6f0c1a52-0b1e-4c0e-9f43-25a1c0de0142", "path": "<Gamepad>/start", "interactions": "", "processors": "", "groups": "", "action": "Pausa", "isComposite": false, "isPartOfComposite": false }
+    ] } ],
+  "controlSchemes": []
+}

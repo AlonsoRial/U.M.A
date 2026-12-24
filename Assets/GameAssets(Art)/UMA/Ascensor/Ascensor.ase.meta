@@ -8,6 +8,7 @@ ScriptedImporter:
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 11500000, guid: 62a9f0aa5b59740cfbadc7e5f9823bb0, type: 3}
+  importerVersion: 2
   textureImporterSettings:
     alphaSource: 1
     mipMapMode: 0
@@ -42,7 +43,9 @@ ScriptedImporter:
     cubemapConvolution: 0
     seamlessCubemap: 0
     alphaIsTransparency: 1
+    spriteTessellationMethod: 0
     spriteTessellationDetail: -1
+    spriteGeometrySubdivision: 0
     textureType: 8
     textureShape: 1
     singleChannelComponent: 0
@@ -83,6 +86,8 @@ ScriptedImporter:
     generateAnimationClips: 1
     addSortingGroup: 1
     addShadowCasters: 0
+    generateIndividualEvents: 1
+    generateSpriteAtlas: 1
   asepriteImporterSettings:
     fileImportMode: 1
     importHiddenLayers: 0
@@ -96,15 +101,16 @@ ScriptedImporter:
     generateAnimationClips: 1
     addSortingGroup: 1
     addShadowCasters: 0
-  importFileNodeState: 1
+    generateIndividualEvents: 1
+    generateSpriteAtlas: 1
   platformSettingsDirtyTick: 638819893807630729
-  textureAssetName: 
   singleSpriteImportData:
   - name: 
     originalName: 
     pivot: {x: 0, y: 0}
     alignment: 0
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 0
@@ -126,6 +132,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.020833332}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 438
@@ -146,6 +153,7 @@ ScriptedImporter:
     pivot: {x: 0.5151515, y: -0.020833332}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -166,6 +174,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 164
@@ -186,6 +195,7 @@ ScriptedImporter:
     pivot: {x: 0.57894737, y: -0.015544041}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -206,6 +216,7 @@ ScriptedImporter:
     pivot: {x: 0.5114504, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -226,6 +237,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 164
@@ -246,6 +258,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.0051282053}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 164
@@ -266,6 +279,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: 0}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 164
@@ -286,6 +300,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 164
@@ -306,6 +321,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 164
@@ -326,6 +342,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 164
@@ -346,6 +363,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 164
@@ -366,6 +384,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 302
@@ -386,6 +405,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 302
@@ -406,6 +426,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 302
@@ -426,6 +447,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 302
@@ -446,6 +468,7 @@ ScriptedImporter:
     pivot: {x: 0.48484847, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -466,6 +489,7 @@ ScriptedImporter:
     pivot: {x: 0.48120302, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -486,6 +510,7 @@ ScriptedImporter:
     pivot: {x: 0.47761193, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -506,6 +531,7 @@ ScriptedImporter:
     pivot: {x: 0.49230772, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 164
@@ -526,6 +552,7 @@ ScriptedImporter:
     pivot: {x: 0.48854965, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -546,6 +573,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 302
@@ -566,6 +594,7 @@ ScriptedImporter:
     pivot: {x: 0.50769234, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 164
@@ -586,6 +615,7 @@ ScriptedImporter:
     pivot: {x: 0.52238804, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -606,6 +636,7 @@ ScriptedImporter:
     pivot: {x: 0.5151515, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -626,6 +657,7 @@ ScriptedImporter:
     pivot: {x: 0.5114504, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 4
@@ -646,6 +678,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 302
@@ -666,6 +699,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 302
@@ -686,6 +720,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 302
@@ -706,6 +741,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 302
@@ -726,6 +762,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 302
@@ -746,6 +783,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 438
@@ -766,6 +804,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 438
@@ -786,6 +825,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.010309277}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 438
@@ -806,6 +846,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.020833332}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 438
@@ -826,6 +867,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.020833332}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 438
@@ -846,6 +888,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.020833332}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 438
@@ -866,6 +909,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.020833332}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 438
@@ -886,6 +930,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.020833332}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 438
@@ -906,6 +951,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.020833332}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 438
@@ -926,6 +972,7 @@ ScriptedImporter:
     pivot: {x: 0.5, y: -0.020833332}
     alignment: 9
     border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
     rect:
       serializedVersion: 2
       x: 574
@@ -942,15 +989,21 @@ ScriptedImporter:
     tessellationDetail: 0
     uvTransform: {x: 574, y: 4}
   spriteSheetImportData: []
+  tileSetImportData: []
   asepriteLayers:
   - layerIndex: 0
-    guid: -338942304
+    uuid:
+      value0: 4164290848
+      value1: 0
+      value2: 0
+      value3: 0
+    guid: -130676448
     name: Ascensor
     layerFlags: 0
     layerType: 0
     blendMode: 0
     cells:
-    - name: Ascensor_Frame_0
+    - name: Frame_0
       frameIndex: 0
       additiveSortOrder: 0
       cellRect:
@@ -959,7 +1012,7 @@ ScriptedImporter:
         width: 128
         height: 192
       spriteId: 3dde4f71877b9b34295bbd1a82045676
-    - name: Ascensor_Frame_1
+    - name: Frame_1
       frameIndex: 1
       additiveSortOrder: 0
       cellRect:
@@ -968,7 +1021,7 @@ ScriptedImporter:
         width: 132
         height: 192
       spriteId: 049b9cf67fdd62a49a5be7d37a02f914
-    - name: Ascensor_Frame_2
+    - name: Frame_2
       frameIndex: 2
       additiveSortOrder: 0
       cellRect:
@@ -977,7 +1030,7 @@ ScriptedImporter:
         width: 128
         height: 196
       spriteId: c6ea668e5575e964f96dd6ae822602bf
-    - name: Ascensor_Frame_3
+    - name: Frame_3
       frameIndex: 3
       additiveSortOrder: 0
       cellRect:
@@ -986,7 +1039,7 @@ ScriptedImporter:
         width: 152
         height: 193
       spriteId: e0d92c534375ab040ae05d4d93c8f862
-    - name: Ascensor_Frame_4
+    - name: Frame_4
       frameIndex: 4
       additiveSortOrder: 0
       cellRect:
@@ -995,7 +1048,7 @@ ScriptedImporter:
         width: 131
         height: 194
       spriteId: 9fdf118e47e290f46baca4ee92d5da21
-    - name: Ascensor_Frame_5
+    - name: Frame_5
       frameIndex: 5
       additiveSortOrder: 0
       cellRect:
@@ -1004,7 +1057,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: 75d20154c97540041b9c2f68b85015a5
-    - name: Ascensor_Frame_6
+    - name: Frame_6
       frameIndex: 6
       additiveSortOrder: 0
       cellRect:
@@ -1013,7 +1066,7 @@ ScriptedImporter:
         width: 128
         height: 195
       spriteId: bfc6607220091fd459b71a851faeb3cd
-    - name: Ascensor_Frame_7
+    - name: Frame_7
       frameIndex: 7
       additiveSortOrder: 0
       cellRect:
@@ -1022,7 +1075,7 @@ ScriptedImporter:
         width: 128
         height: 196
       spriteId: c51a4627d4a4d3b45acb084c8ddf5e15
-    - name: Ascensor_Frame_8
+    - name: Frame_8
       frameIndex: 8
       additiveSortOrder: 0
       cellRect:
@@ -1031,7 +1084,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: 81a0cf8567b44134d918989bd6882090
-    - name: Ascensor_Frame_9
+    - name: Frame_9
       frameIndex: 9
       additiveSortOrder: 0
       cellRect:
@@ -1040,7 +1093,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: 4a777ba34e02c0e4fb5f7375a4b72242
-    - name: Ascensor_Frame_10
+    - name: Frame_10
       frameIndex: 10
       additiveSortOrder: 0
       cellRect:
@@ -1049,7 +1102,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: 54c1eca95d3a08647a8fc5640bdd810f
-    - name: Ascensor_Frame_11
+    - name: Frame_11
       frameIndex: 11
       additiveSortOrder: 0
       cellRect:
@@ -1058,7 +1111,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: 78566985908f249488f23f9f4e3c6c8b
-    - name: Ascensor_Frame_12
+    - name: Frame_12
       frameIndex: 12
       additiveSortOrder: 0
       cellRect:
@@ -1067,7 +1120,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: 2707af285183abe44bcae622153af07f
-    - name: Ascensor_Frame_13
+    - name: Frame_13
       frameIndex: 13
       additiveSortOrder: 0
       cellRect:
@@ -1076,7 +1129,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: 4623ea0c04993084295548cdaeca8327
-    - name: Ascensor_Frame_14
+    - name: Frame_14
       frameIndex: 14
       additiveSortOrder: 0
       cellRect:
@@ -1085,7 +1138,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: d2362d340e203c24cbc4657091c7c4bb
-    - name: Ascensor_Frame_15
+    - name: Frame_15
       frameIndex: 15
       additiveSortOrder: 0
       cellRect:
@@ -1094,7 +1147,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: cbd68fa00a250ea44b7158adcf4f7f5b
-    - name: Ascensor_Frame_16
+    - name: Frame_16
       frameIndex: 16
       additiveSortOrder: 0
       cellRect:
@@ -1103,7 +1156,7 @@ ScriptedImporter:
         width: 132
         height: 194
       spriteId: 487073393a441174391e05d6b8462250
-    - name: Ascensor_Frame_17
+    - name: Frame_17
       frameIndex: 17
       additiveSortOrder: 0
       cellRect:
@@ -1112,7 +1165,7 @@ ScriptedImporter:
         width: 133
         height: 194
       spriteId: d4be18972e2dfc54fafe1788972a5fba
-    - name: Ascensor_Frame_18
+    - name: Frame_18
       frameIndex: 18
       additiveSortOrder: 0
       cellRect:
@@ -1121,7 +1174,7 @@ ScriptedImporter:
         width: 134
         height: 194
       spriteId: 634c8f46ac1316341a3617252728e062
-    - name: Ascensor_Frame_19
+    - name: Frame_19
       frameIndex: 19
       additiveSortOrder: 0
       cellRect:
@@ -1130,7 +1183,7 @@ ScriptedImporter:
         width: 130
         height: 194
       spriteId: e4c6c3842b9231e4faf865f865208ec9
-    - name: Ascensor_Frame_20
+    - name: Frame_20
       frameIndex: 20
       additiveSortOrder: 0
       cellRect:
@@ -1139,7 +1192,7 @@ ScriptedImporter:
         width: 131
         height: 194
       spriteId: 098c87e706ee4f041be079c6fc1503a0
-    - name: Ascensor_Frame_21
+    - name: Frame_21
       frameIndex: 21
       additiveSortOrder: 0
       cellRect:
@@ -1148,7 +1201,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: 74f2f46113e10de4bb2cab3119649664
-    - name: Ascensor_Frame_22
+    - name: Frame_22
       frameIndex: 22
       additiveSortOrder: 0
       cellRect:
@@ -1157,7 +1210,7 @@ ScriptedImporter:
         width: 130
         height: 194
       spriteId: 6d8ae13f8c98d1c4eb84381400724079
-    - name: Ascensor_Frame_23
+    - name: Frame_23
       frameIndex: 23
       additiveSortOrder: 0
       cellRect:
@@ -1166,7 +1219,7 @@ ScriptedImporter:
         width: 134
         height: 194
       spriteId: 1b04b1737a0fbb045b405cd66be7d9ab
-    - name: Ascensor_Frame_24
+    - name: Frame_24
       frameIndex: 24
       additiveSortOrder: 0
       cellRect:
@@ -1175,7 +1228,7 @@ ScriptedImporter:
         width: 132
         height: 194
       spriteId: 89d73a44993d50f45ac65899f39e1431
-    - name: Ascensor_Frame_25
+    - name: Frame_25
       frameIndex: 25
       additiveSortOrder: 0
       cellRect:
@@ -1184,7 +1237,7 @@ ScriptedImporter:
         width: 131
         height: 194
       spriteId: 3801296a71febfa4e81ac9a252ff1066
-    - name: Ascensor_Frame_26
+    - name: Frame_26
       frameIndex: 26
       additiveSortOrder: 0
       cellRect:
@@ -1193,7 +1246,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: 3efa860193e766a44ba2050999d22de0
-    - name: Ascensor_Frame_27
+    - name: Frame_27
       frameIndex: 27
       additiveSortOrder: 0
       cellRect:
@@ -1202,7 +1255,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: af53fec69eafaa44d9aca477c01ed0ed
-    - name: Ascensor_Frame_28
+    - name: Frame_28
       frameIndex: 28
       additiveSortOrder: 0
       cellRect:
@@ -1211,7 +1264,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: 74b86d828e4609a4a9c5426dcb83ee0c
-    - name: Ascensor_Frame_29
+    - name: Frame_29
       frameIndex: 29
       additiveSortOrder: 0
       cellRect:
@@ -1220,7 +1273,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: 6440283b703075744a54697b32cc62c6
-    - name: Ascensor_Frame_30
+    - name: Frame_30
       frameIndex: 30
       additiveSortOrder: 0
       cellRect:
@@ -1229,7 +1282,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: 21c0457c5e5ba16489bb116626db0aa0
-    - name: Ascensor_Frame_31
+    - name: Frame_31
       frameIndex: 31
       additiveSortOrder: 0
       cellRect:
@@ -1238,7 +1291,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: acd6e6743fb90ad42b336b7b550996a7
-    - name: Ascensor_Frame_32
+    - name: Frame_32
       frameIndex: 32
       additiveSortOrder: 0
       cellRect:
@@ -1247,7 +1300,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: 6724309c9e00a2f42a959bc29c6b983c
-    - name: Ascensor_Frame_33
+    - name: Frame_33
       frameIndex: 33
       additiveSortOrder: 0
       cellRect:
@@ -1256,7 +1309,7 @@ ScriptedImporter:
         width: 128
         height: 194
       spriteId: fa443318e2eea1146a4d2d2a2a5f7e94
-    - name: Ascensor_Frame_34
+    - name: Frame_34
       frameIndex: 34
       additiveSortOrder: 0
       cellRect:
@@ -1265,7 +1318,7 @@ ScriptedImporter:
         width: 128
         height: 192
       spriteId: b1812dd9d246a514bba7e6d6236025cd
-    - name: Ascensor_Frame_35
+    - name: Frame_35
       frameIndex: 35
       additiveSortOrder: 0
       cellRect:
@@ -1274,7 +1327,7 @@ ScriptedImporter:
         width: 128
         height: 192
       spriteId: 236ef2e628b25fd44ae193f11d077fb0
-    - name: Ascensor_Frame_36
+    - name: Frame_36
       frameIndex: 36
       additiveSortOrder: 0
       cellRect:
@@ -1283,7 +1336,7 @@ ScriptedImporter:
         width: 128
         height: 192
       spriteId: 1f8460d1cc8afd4469cc1fc87384fa41
-    - name: Ascensor_Frame_37
+    - name: Frame_37
       frameIndex: 37
       additiveSortOrder: 0
       cellRect:
@@ -1292,7 +1345,7 @@ ScriptedImporter:
         width: 128
         height: 192
       spriteId: 6f8cf6e7db52bd74e911131df087a6e3
-    - name: Ascensor_Frame_38
+    - name: Frame_38
       frameIndex: 38
       additiveSortOrder: 0
       cellRect:
@@ -1301,7 +1354,7 @@ ScriptedImporter:
         width: 128
         height: 192
       spriteId: 9696aaecf1345ee4e8dea80418b43c17
-    - name: Ascensor_Frame_39
+    - name: Frame_39
       frameIndex: 39
       additiveSortOrder: 0
       cellRect:
@@ -1310,7 +1363,7 @@ ScriptedImporter:
         width: 128
         height: 192
       spriteId: 970db040b1193e346a036d0a9654ac8f
-    - name: Ascensor_Frame_40
+    - name: Frame_40
       frameIndex: 40
       additiveSortOrder: 0
       cellRect:
@@ -1320,7 +1373,10 @@ ScriptedImporter:
         height: 192
       spriteId: 2e715a06f70be73498e97fb346497f56
     linkedCells: []
+    tileCells: []
+    tileSetIndex: 0
     parentIndex: -1
+  tileSets: []
   platformSettings:
   - name: DefaultTexturePlatform
     overridden: 0
@@ -1348,5 +1404,5 @@ ScriptedImporter:
     androidETC2FallbackOverride: 0
   generatePhysicsShape: 0
   secondarySpriteTextures: []
-  spritePackingTag: 
+  previousTextureSize: {x: 1024, y: 2048}
   canvasSize: {x: 140, y: 200}

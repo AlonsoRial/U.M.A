@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6d9825ea5c4f994e9455e5d979c3835, type: 3}
+  m_Name: Casilla_Azul
+  m_EditorClassIdentifier: Uma25::Uma25.AutoTile
+  tipo: 4
+  unico: {fileID: 1589468394, guid: 0f784f3d3e35fb74e89bd6acf51d90f4, type: 3}
+  variantes: []
+  rellenos: []
